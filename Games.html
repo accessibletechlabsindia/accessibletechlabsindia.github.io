@@ -2,21 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Professional Assessment Games | Accessible Tech Labs India</title>
-<link rel="stylesheet" href="css/style.css">
-<meta name="description" content="Experience high-quality, inclusive gaming with our collection of fully accessible games. Accessible Tech Labs India creates engaging and professional gaming experiences designed to be enjoyed by everyone, regardless of visual ability.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+<title>Accessible Cognitive Assessment Games | Accessible Tech Labs India</title>
+<meta name="description" content="Play fully accessible cognitive assessment games engineered by Accessible Tech Labs India with full screen-reader support and adaptive difficulty.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
 <meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/Games.html">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Accessible Cognitive Assessment Games | Accessible Tech Labs India">
+<meta property="og:description" content="Play fully accessible cognitive assessment games engineered by Accessible Tech Labs India with full screen-reader support and adaptive difficulty.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/Games.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accessible Cognitive Assessment Games | Accessible Tech Labs India">
+<meta name="twitter:description" content="Play fully accessible cognitive assessment games engineered by Accessible Tech Labs India with full screen-reader support and adaptive difficulty.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Accessible Cognitive Assessment Games",
+  "url": "https://accessibletechlabsindia.org/Games.html",
+  "description": "Play fully accessible cognitive assessment games engineered by Accessible Tech Labs India with full screen-reader support and adaptive difficulty.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  }
+}
+</script>
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" data-skip-search="true" href="#softwareSearch">Skip to search</a>
 
 <atli-header path="" active="games"></atli-header>
-<main id="main" class="main-container">
+<main id="main" class="main-container" tabindex="-1">
 
 <section class="card" role="region" aria-labelledby="intro-heading">
 <h2 id="intro-heading" class="section-header mt-0">Engineering Interactive Excellence</h2>
@@ -28,13 +64,13 @@ Our development cycle focuses on the creation of robust logic engines capable of
 </p>
 </section>
 
-<section class="card">
-<h2 class="section-header mt-0">Intelligent Assessment Search</h2>
+<section class="card" role="search" aria-labelledby="games-search-heading">
+<h2 id="games-search-heading" class="section-header mt-0">Intelligent Assessment Search</h2>
 <label for="softwareSearch" style="display: block; font-weight: bold; margin-bottom: 10px; color: var(--primary-blue);">Search active professional games and assessments...</label>
-<input type="text" id="softwareSearch" placeholder="Type to search..." aria-label="Search games">
+<input type="search" id="softwareSearch" placeholder="Type to search..." aria-label="Search games">
 <div style="margin-top: 20px;">
 <button class="btn" onclick="searchSoftware()">Search Engine</button>
-<button class="btn" onclick="clearSearch()" style="background-color: #64748b; margin-left: 10px;">Clear Filters</button>
+<button class="btn" id="clearGamesSearchBtn" onclick="clearSearch()" style="background-color: #64748b; margin-left: 10px; display: none;">Clear Filters</button>
 </div>
 <p id="searchStatus" aria-live="polite" style="color: #28a745; font-weight: bold; margin-top: 15px; font-size: 1.1rem;"></p>
 </section>
@@ -96,9 +132,15 @@ function searchSoftware() {
 
 function clearSearch() {
     document.getElementById("softwareSearch").value = "";
+    document.getElementById("clearGamesSearchBtn").style.display = "none";
     showAll();
     document.getElementById("searchStatus").innerText = "Search parameters cleared. All assessments visible.";
+    document.getElementById("softwareSearch").focus();
 }
+
+document.getElementById("softwareSearch").addEventListener("input", function(e) {
+    document.getElementById("clearGamesSearchBtn").style.display = e.target.value.trim().length > 0 ? "inline-block" : "none";
+});
 
 document.getElementById("softwareSearch").addEventListener("keydown", function(e) {
     if (e.key === "Enter") {

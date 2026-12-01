@@ -2,135 +2,55 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Professional Personalized Age Dashboard | Accessible Tech Labs India</title>
-<meta name="description" content="Calculate exact chronological data instantly with our high-precision, web-based Age Calculator. A lightning-fast, highly accessible browser utility for accurate time and date analytics.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Age & Birthday Calculator | Accessible Tech Labs India</title>
+<meta name="description" content="Calculate exact chronological age in years, months, days, and seconds with upcoming birthday milestones in a screen-reader friendly web utility.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/age-calculator.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Accessible Age & Birthday Calculator | Accessible Tech Labs India">
+<meta property="og:description" content="Calculate exact chronological age in years, months, days, and seconds with upcoming birthday milestones in a screen-reader friendly web utility.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/age-calculator.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accessible Age & Birthday Calculator | Accessible Tech Labs India">
+<meta name="twitter:description" content="Calculate exact chronological age in years, months, days, and seconds with upcoming birthday milestones in a screen-reader friendly web utility.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
 <link rel="stylesheet" href="../css/style.css">
-<style>
-:root {
---bg-color: #0f172a;
---card-bg: #1e293b;
---text-main: #f8fafc;
---accent-primary: #3b82f6;
---accent-success: #22c55e;
---accent-warning: #f59e0b;
---border-radius: 16px;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Accessible Age & Birthday Calculator",
+  "url": "https://accessibletechlabsindia.org/tools/age-calculator.html",
+  "description": "Calculate exact chronological age in years, months, days, and seconds with upcoming birthday milestones in a screen-reader friendly web utility.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
 }
-body {
-background-color: var(--bg-color);
-color: var(--text-main);
-font-family: 'Segoe UI', system-ui, sans-serif;
-margin: 0;
-padding: 0;
-}
-#main-container {
-max-width: 800px;
-margin: 40px auto;
-background: var(--card-bg);
-padding: 40px;
-border-radius: var(--border-radius);
-box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
-border: 1px solid rgba(255,255,255,0.1);
-}
-.description-section {
-margin: 30px 0;
-line-height: 1.8;
-text-align: justify;
-background: rgba(255,255,255,0.03);
-padding: 20px;
-border-radius: 8px;
-}
-.input-section {
-display: grid;
-gap: 25px;
-margin-bottom: 35px;
-}
-.field-group {
-display: flex;
-flex-direction: column;
-gap: 10px;
-}
-label {
-font-weight: 600;
-font-size: 1.1rem;
-color: var(--accent-primary);
-}
-input {
-padding: 15px;
-border-radius: 8px;
-border: 2px solid #334155;
-background: #000;
-color: #00ff00;
-font-size: 1.1rem;
-}
-input:focus {
-outline: 4px solid #fbbf24;
-border-color: var(--accent-primary);
-}
-.controls {
-display: flex;
-gap: 15px;
-flex-wrap: wrap;
-}
-button {
-flex: 1;
-padding: 16px;
-border: none;
-border-radius: 8px;
-font-weight: 700;
-font-size: 1rem;
-cursor: pointer;
-transition: all 0.2s;
-text-transform: uppercase;
-}
-.btn-calc { background: var(--accent-success); color: #000; }
-.btn-reset { background: #64748b; color: white; }
-.btn-copy { background: var(--accent-primary); color: white; display: none; }
-.btn-report { background: var(--accent-warning); color: #000; display: none; margin-top: 15px; width: 100%; }
-#result-area {
-display: none;
-margin-top: 40px;
-border-top: 2px solid #334155;
-padding-top: 30px;
-}
-h2, h3 { color: var(--accent-primary); margin-top: 30px; }
-.stat-card {
-background: rgba(0,0,0,0.2);
-padding: 20px;
-border-radius: 12px;
-border-left: 4px solid var(--accent-primary);
-margin-bottom: 15px;
-}
-.progress-container {
-margin: 20px 0;
-background: #000;
-border-radius: 20px;
-height: 30px;
-overflow: hidden;
-border: 1px solid #334155;
-}
-#life-bar {
-height: 100%;
-background: linear-gradient(90deg, #22c55e, #3b82f6);
-width: 0%;
-transition: width 1s ease-in-out;
-}
-header, footer {
-background: #000;
-padding: 20px;
-text-align: center;
-}
-nav a {
-color: var(--accent-primary);
-margin: 0 15px;
-text-decoration: none;
-font-weight: bold;
-}
-nav a:focus { outline: 2px solid yellow; }
-</style>
+</script>
 </head>
-<body>
-<a class="skip-link" href="#main" style="position: absolute; left: -9999px; background: #fbbf24; color: #000; padding: 10px; z-index: 100;">Skip to main content</a>
+<body data-page="age-calculator">
+<a class="skip-link" href="#main">Skip to main content</a>
 <atli-header path="../" active="tools"></atli-header>
 <main id="main">
 <div id="status" aria-live="assertive" style="position: absolute; left: -9999px;"></div>

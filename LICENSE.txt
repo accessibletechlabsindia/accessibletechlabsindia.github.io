@@ -25,7 +25,7 @@ Licensee is categorically prohibited from:
 (c) Monetizing, charging access fees, wrapping behind paid subscriptions, or bundling the Software within ad-supported platforms without prior, explicit, sealed commercial agreements from the Author.
 
 5. RESERVATION OF PROPRIETARY DESKTOP ASSETS
-This License governs strictly the open client-side web tools, DOM wrappers, and user interfaces within this public repository. It confers zero license, access, or rights to the compiled binary source codes, algorithms, or assemblies of proprietary desktop suites distributed through the Microsoft Store (including ATL Media Downloader, ImageMaster Studio, and Media Composer Engine), which remain strictly governed by their independent Enterprise End-User License Agreements (EULA).
+This License governs strictly the open client-side web tools, DOM wrappers, and user interfaces within this public repository. It confers zero license, access, or rights to the compiled binary source codes, algorithms, or assemblies of proprietary desktop suites distributed through the Microsoft Store (including ATL Media Downloader, ImageMaster Studio, Media Composer Engine, VoiceMorph Studio, and ATL Studio Recorder), which remain strictly governed by their independent Enterprise End-User License Agreements (EULA).
 
 6. ZERO-KNOWLEDGE ARCHITECTURAL COVENANT
 The Software operates on a strict zero-knowledge, local hardware execution model. The Author provides no warranty, infrastructure, or capability to retrieve lost local cryptographic keys, forgotten vault passwords, or purged ephemeral payloads. Operational security and independent file redundancy remain the sole burden of the user.

@@ -2,21 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Software - Accessible Tech Labs India</title>
-<link rel="stylesheet" href="css/style.css">
-<meta name="description" content="Explore a diverse collection of high-quality, fully accessible software designed for everyone. At Accessible Tech Labs India, we specialize in creating inclusive digital solutions that combine professional performance with seamless usability.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+<title>Accessible Windows Desktop Software | Accessible Tech Labs India</title>
+<meta name="description" content="Download certified, 100% screen-reader accessible Windows desktop software by Accessible Tech Labs India, built with offline zero-knowledge privacy.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
 <meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/software.html">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Accessible Windows Desktop Software | Accessible Tech Labs India">
+<meta property="og:description" content="Download certified, 100% screen-reader accessible Windows desktop software by Accessible Tech Labs India, built with offline zero-knowledge privacy.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/software.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accessible Windows Desktop Software | Accessible Tech Labs India">
+<meta name="twitter:description" content="Download certified, 100% screen-reader accessible Windows desktop software by Accessible Tech Labs India, built with offline zero-knowledge privacy.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Accessible Windows Desktop Software",
+  "url": "https://accessibletechlabsindia.org/software.html",
+  "description": "Download certified, 100% screen-reader accessible Windows desktop software by Accessible Tech Labs India, built with offline zero-knowledge privacy.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  }
+}
+</script>
 </head>
 
 <body>
 
 <a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" data-skip-search="true" href="#softwareSearch">Skip to search</a>
 <atli-header path="" active="software"></atli-header>
-<main id="main" class="main-container">
+<main id="main" class="main-container" tabindex="-1">
 
 <section class="card" role="region" aria-labelledby="standards-heading">
 <h2 id="standards-heading" class="section-header mt-0">The Gold Standard of Inclusive Desktop Engineering</h2>
@@ -24,20 +60,20 @@
 Welcome to the official digital distribution hub of Accessible Tech Labs India. Our desktop software suite represents the pinnacle of inclusive design, engineered specifically for high-performance offline environments with a strict "Screen Reader First" philosophy. Security and User Sovereignty are our non-negotiable pillars. We employ a Zero-Knowledge architecture, meaning your sensitive documents, personal data, and operational logs never leave your local machine.
 </p>
 <p class="justify-text">
-<strong>Important Platform Update:</strong> Accessible Tech Labs India has officially and permanently discontinued all command-line interface (CLI) applications. This includes the complete deprecation of the ATL Package Manager, Run History Maintenance, System Diagnosis Engine, SystemCore Manager, Temporary Files Maintenance, Text To Audio Converter, Website Blocker, and Wifi Password Finder. Moving forward, we are operating strictly with native, high-performance graphical Windows applications. Currently, our portfolio consists of exactly three flagship applications. Our distribution strategy has also evolved: we now exclusively feature and distribute software that is officially certified and published on the Microsoft Store, ensuring maximum security, reliability, and seamless automatic updates for our users.
+<strong>Important Platform Update:</strong> Accessible Tech Labs India has officially and permanently discontinued all command-line interface (CLI) applications. This includes the complete deprecation of the ATL Package Manager, Run History Maintenance, System Diagnosis Engine, SystemCore Manager, Temporary Files Maintenance, Text To Audio Converter, Website Blocker, and Wifi Password Finder. Moving forward, we are operating strictly with native, high-performance graphical Windows applications. Our distribution strategy has also evolved: we now exclusively feature and distribute software that is officially certified and published on the Microsoft Store, ensuring maximum security, reliability, and seamless automatic updates for our users.
 </p>
 <p class="justify-text mb-0">
 <strong>A Critical Security Advisory:</strong> This platform and the Microsoft Store are the ONLY official and authorized sources for software developed by Accessible Tech Labs India. We strongly advise our global user community to exercise extreme caution against unauthorized third-party distributors to prevent compromised code or malicious scripts. Trust the official laboratory for guaranteed reliability and experience the power of professional-grade tools where accessibility meets absolute security.
 </p>
 </section>
 
-<section class="card">
-<h2 class="section-header mt-0">Intelligent Software Search</h2>
+<section class="card" role="search" aria-labelledby="software-search-heading">
+<h2 id="software-search-heading" class="section-header mt-0">Intelligent Software Search</h2>
 <label for="softwareSearch" style="display: block; font-weight: bold; margin-bottom: 10px; color: var(--primary-blue);">Type to search all enterprise software...</label>
-<input type="text" id="softwareSearch" placeholder="Search software..." aria-label="Search software">
+<input type="search" id="softwareSearch" placeholder="Search software..." aria-label="Search software">
 <div style="margin-top: 20px;">
 <button class="btn" onclick="searchSoftware()">Search Engine</button>
-<button class="btn" onclick="clearSearch()" style="background-color: #64748b; margin-left: 10px;">Clear Filters</button>
+<button class="btn" id="clearSoftwareSearchBtn" onclick="clearSearch()" style="background-color: #64748b; margin-left: 10px; display: none;">Clear Filters</button>
 </div>
 <p id="searchStatus" aria-live="polite" style="color: #28a745; font-weight: bold; margin-top: 15px; font-size: 1.1rem;"></p>
 </section>
@@ -68,6 +104,22 @@ The world's most comprehensive accessibility-first image processing suite. It in
 The next-generation, premium media processing suite. Engineered with strict accessibility, it empowers users with over 20 advanced, smart media tools including AI track separation, 8D spatial audio, and studio-grade cinematic recording completely offline.
 </p>
 <a href="software/Media Composer Engine/Media Composer Engine.html" class="btn">Open Media Composer Engine</a>
+</div>
+
+<div class="feature-card" role="region" aria-label="VoiceMorph Studio">
+<h3>VoiceMorph Studio</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">
+An enterprise-grade, 100% screen-reader accessible real-time voice changer, dual-side live call recorder, WhatsApp voice note studio, and offline vocal privacy engine for Windows operating strictly with zero-knowledge local processing.
+</p>
+<a href="software/voicemorph-studio/voicemorph-studio.html" class="btn">Open VoiceMorph Studio</a>
+</div>
+
+<div class="feature-card" role="region" aria-label="ATL Studio Recorder">
+<h3>ATL Studio Recorder</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">
+The flagship all-in-one 4K/60FPS screen recorder, multi-track stereo audio studio, webcam video recorder, and FFmpeg post-production mastering suite for Windows, featuring our pioneering Mouse Sonar Audio Radar and Native Window Privacy Shield (F8).
+</p>
+<a href="software/atl-studio-recorder/atl-studio-recorder.html" class="btn">Open ATL Studio Recorder</a>
 </div>
 </div>
 </main>
@@ -111,9 +163,15 @@ function searchSoftware() {
 
 function clearSearch() {
     document.getElementById("softwareSearch").value = "";
+    document.getElementById("clearSoftwareSearchBtn").style.display = "none";
     resetSearchVisibility();
     document.getElementById("searchStatus").innerText = "Search parameters cleared. All software visible.";
+    document.getElementById("softwareSearch").focus();
 }
+
+document.getElementById("softwareSearch").addEventListener("input", function(e) {
+    document.getElementById("clearSoftwareSearchBtn").style.display = e.target.value.trim().length > 0 ? "inline-block" : "none";
+});
 
 document.getElementById("softwareSearch").addEventListener("keydown", function(e) {
     if (e.key === "Enter") {

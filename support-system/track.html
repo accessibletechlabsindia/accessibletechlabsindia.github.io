@@ -2,32 +2,78 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Live Ticket Tracking - Accessible Tech Labs India</title>
-<meta name="description" content="Official Live Ticket Tracking for Accessible Tech Labs India. Check engineering progress and ticket updates in real time.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Support Ticket Status Tracker | Accessible Tech Labs India</title>
+<meta name="description" content="Track real-time engineering progress on your support ticket, read official resolutions, and message your assigned engineer using your Ticket ID.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/support-system/track.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Live Support Ticket Status Tracker | Accessible Tech Labs India">
+<meta property="og:description" content="Track real-time engineering progress on your support ticket, read official resolutions, and message your assigned engineer using your Ticket ID.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/support-system/track.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Live Support Ticket Status Tracker | Accessible Tech Labs India">
+<meta name="twitter:description" content="Track real-time engineering progress on your support ticket, read official resolutions, and message your assigned engineer using your Ticket ID.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
 <link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Live Support Ticket Status Tracker",
+  "url": "https://accessibletechlabsindia.org/support-system/track.html",
+  "description": "Track real-time engineering progress on your support ticket, read official resolutions, and message your assigned engineer using your Ticket ID.",
+  "applicationCategory": "SupportApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
+}
+</script>
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" data-skip-search="true" href="#ticketInput">Skip to search</a>
 
 <atli-header path="../" active="support"></atli-header>
-<main id="main" class="main-container">
+<main id="main" class="main-container" tabindex="-1">
 
 <section class="voluntary-box" role="region" aria-labelledby="track-manifesto-heading">
 <h2 id="track-manifesto-heading" class="mt-0">Live Ticket Tracking Portal</h2>
 <p class="justify-text">
 Transparency and privacy are central to our work. You can check the current status of your submitted ticket at any time by simply entering your 8-character Ticket ID (such as ATLIAB12). No account login or password is required.
 </p>
-<p class="justify-text mb-0">
+<p class="justify-text">
 Our tracking system allows you to see whether your ticket is Open, In Progress, or Resolved. If our engineer has sent you an inquiry, you can directly read the question and reply from this page.
+</p>
+<p class="mb-0">
+<strong>Need to report a new issue or suggestion?</strong> <a href="index.html" style="color: var(--primary-blue); font-weight: bold; text-decoration: underline;">Submit a New Support Ticket Here</a>
 </p>
 </section>
 
-<div class="card">
+<div class="card" role="search" aria-labelledby="searchHeading">
 <h2 id="searchHeading" class="mt-0" tabindex="-1">Check Ticket Status</h2>
-<p><strong>Enter Ticket ID (e.g. ATLIAB12) *</strong></p>
-<input type="text" id="ticketInput" placeholder="ATLIXXXX" maxlength="12" aria-required="true" autocomplete="off" style="font-family: monospace; letter-spacing: 2px;">
+<label for="ticketInput" style="display: block; margin-bottom: 10px;"><strong>Enter Ticket ID (e.g. ATLIAB12) *</strong></label>
+<input type="search" id="ticketInput" placeholder="ATLIXXXX" maxlength="12" aria-required="true" autocomplete="off" style="font-family: monospace; letter-spacing: 2px;">
 <br><br>
 <button id="queryBtn" class="btn" onclick="triggerQuery()">Check Status</button>
 <button class="btn" onclick="purgeSearchBuffer()" style="background-color: #64748b;">Clear</button>

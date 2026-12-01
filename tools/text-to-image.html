@@ -2,75 +2,55 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Professional Bulk Text to Image - Accessible Tech Labs India</title>
-<meta name="description" content="Generate stunning visuals from text descriptions using our advanced web-based rendering engine. A high-tech digital canvas bringing your ideas to life instantly and securely.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offline Bulk Text to Image Generator | Accessible Tech Labs India</title>
+<meta name="description" content="Render plain text or bulk text files into high-contrast, shareable visual image cards locally in your browser using HTML5 Canvas.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/text-to-image.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Offline Bulk Text to Image Generator | Accessible Tech Labs India">
+<meta property="og:description" content="Render plain text or bulk text files into high-contrast, shareable visual image cards locally in your browser using HTML5 Canvas.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/text-to-image.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Offline Bulk Text to Image Generator | Accessible Tech Labs India">
+<meta name="twitter:description" content="Render plain text or bulk text files into high-contrast, shareable visual image cards locally in your browser using HTML5 Canvas.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
 <link rel="stylesheet" href="../css/style.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-<style>
-.control-panel {
-    background: #f8f9fa;
-    padding: 25px;
-    border-radius: 12px;
-    border-left: 6px solid #005a9c;
-    margin-bottom: 25px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Offline Bulk Text to Image Generator",
+  "url": "https://accessibletechlabsindia.org/tools/text-to-image.html",
+  "description": "Render plain text or bulk text files into high-contrast, shareable visual image cards locally in your browser using HTML5 Canvas.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
 }
-.setting-row {
-    margin-bottom: 15px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    align-items: center;
-}
-#canvasPreview {
-    max-width: 100%;
-    height: auto;
-    border: 2px solid #005a9c;
-    border-radius: 8px;
-    margin-top: 20px;
-    display: none;
-}
-progress {
-    width: 100%;
-    height: 30px;
-    display: none;
-    margin: 15px 0;
-}
-textarea {
-    width: 100%;
-    height: 150px;
-    padding: 12px;
-    border-radius: 6px;
-    border: 1px solid #ccc;
-    font-family: inherit;
-    font-size: 1rem;
-}
-.action-group {
-    display: flex;
-    gap: 12px;
-    margin-top: 20px;
-    flex-wrap: wrap;
-}
-.preset-group {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-.preset-btn {
-    padding: 8px 12px;
-    background: #e9ecef;
-    border: 1px solid #adb5bd;
-    border-radius: 4px;
-    cursor: pointer;
-}
-.preset-btn:hover {
-    background: #005a9c;
-    color: white;
-}
-</style>
+</script>
 </head>
-<body>
+<body data-page="text-to-image">
 
 <a class="skip-link" href="#main">Skip to main content</a>
 

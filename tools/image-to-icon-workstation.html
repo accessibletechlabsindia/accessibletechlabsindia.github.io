@@ -2,56 +2,60 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Professional Image to Icon Workstation - Accessible Tech Labs India</title>
-<meta name="description" content="Transform graphics into production-ready icons with our web-based Image to Icon Workstation. A complete online suite for developers demanding rapid, high-fidelity format conversion.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image to Windows Icon (.ICO) Converter | Accessible Tech Labs India</title>
+<meta name="description" content="Transform PNG, JPG, and WebP graphics into multi-resolution Windows .ICO files locally in your browser with full screen reader accessibility.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/image-to-icon-workstation.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Image to Windows Icon (.ICO) Converter | Accessible Tech Labs India">
+<meta property="og:description" content="Transform PNG, JPG, and WebP graphics into multi-resolution Windows .ICO files locally in your browser with full screen reader accessibility.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/image-to-icon-workstation.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Image to Windows Icon (.ICO) Converter | Accessible Tech Labs India">
+<meta name="twitter:description" content="Transform PNG, JPG, and WebP graphics into multi-resolution Windows .ICO files locally in your browser with full screen reader accessibility.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<link rel="stylesheet" href="../css/style.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-<style>
-header, nav, footer { display: block; }
-body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; margin: 0; background: #f0f4f8; color: #1a2b3c; line-height: 1.6; }
-.skip-link { position: absolute; top: -40px; left: 0; background: #005a9c; color: white; padding: 10px; z-index: 1000; transition: top 0.3s; font-weight: bold; }
-.skip-link:focus { top: 0; }
-header { background: linear-gradient(135deg, #005a9c 0%, #003d6b 100%); color: white; padding: 35px 0; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.15); }
-header h1 { margin: 0; font-size: 2.6em; letter-spacing: 1.5px; text-transform: uppercase; }
-nav { background-color: #002d50; padding: 14px 0; text-align: center; border-bottom: 4px solid #ffdd00; }
-nav a { color: rgba(255,255,255,0.9); text-decoration: none; margin: 0 20px; font-weight: 700; font-size: 1.1em; transition: 0.3s; }
-nav a:hover, nav a:focus { color: #ffdd00; outline: none; }
-.main-container { max-width: 1100px; margin: 40px auto; padding: 0 25px; }
-.card { background: #ffffff; border-radius: 24px; padding: 45px; box-shadow: 0 20px 50px rgba(0,0,0,0.08); border: 1px solid #e1e8ed; position: relative; overflow: hidden; }
-.card::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 8px; background: #005a9c; }
-.tool-header { margin-bottom: 35px; }
-.tool-header h2 { color: #005a9c; margin: 0 0 15px 0; font-size: 2.2em; border-bottom: 2px solid #f0f4f8; padding-bottom: 10px; }
-.tool-header p { margin: 0; color: #4a5568; font-size: 1.15em; text-align: justify; line-height: 1.8; }
-.upload-section { background: #f8fbff; border: 3px dashed #cbd5e0; border-radius: 16px; padding: 50px; text-align: center; transition: 0.4s; margin-bottom: 30px; }
-.upload-section:focus-within { border-color: #005a9c; background: #f0f7ff; }
-.file-label { font-size: 1.6em; font-weight: 800; color: #005a9c; cursor: pointer; display: block; margin-bottom: 15px; }
-.file-input { padding: 10px; background: white; border: 1px solid #cbd5e0; border-radius: 8px; font-size: 1em; width: 100%; max-width: 400px; }
-#workspaceArea { display: none; }
-.control-panel { background: #f7fafc; padding: 30px; border-radius: 20px; border: 1px solid #edf2f7; margin-bottom: 30px; }
-.control-group { margin-bottom: 25px; }
-.control-label { display: block; font-weight: 800; font-size: 1.3em; color: #2d3748; margin-bottom: 10px; }
-.styled-select { width: 100%; padding: 15px 20px; font-size: 1.1em; font-weight: 700; border-radius: 12px; border: 2px solid #cbd5e0; background: white; color: #1a202c; cursor: pointer; }
-.btn-process { background: #005a9c; color: white; padding: 20px; border-radius: 14px; border: none; font-weight: 900; font-size: 1.3em; cursor: pointer; width: 100%; transition: 0.3s; box-shadow: 0 10px 20px rgba(0,90,156,0.2); }
-.btn-process:hover { background: #003d6b; transform: translateY(-2px); }
-.progress-container { margin-top: 30px; display: none; text-align: center; }
-.progress-bar-bg { background: #e2e8f0; border-radius: 15px; height: 25px; overflow: hidden; width: 100%; position: relative; }
-.progress-fill { background: linear-gradient(90deg, #005a9c, #00b4db); height: 100%; width: 0%; transition: width 0.2s; }
-.progress-text { font-weight: 800; color: #2d3748; margin-top: 10px; font-size: 1.2em; display: block; }
-.export-zone { margin-top: 40px; display: none; padding: 35px; background: #f0fff4; border-radius: 20px; border: 2px dashed #68d391; text-align: center; }
-.btn-download { background: #28a745; color: white; text-decoration: none; padding: 20px 60px; border-radius: 15px; font-weight: 900; font-size: 1.5em; display: inline-block; cursor: pointer; margin-top: 20px; transition: 0.3s; }
-.btn-download:hover { background: #218838; transform: translateY(-2px); }
-.btn-discard { background: none; border: none; color: #e53e3e; text-decoration: underline; font-weight: 800; cursor: pointer; font-size: 1.1em; margin-top: 25px; }
-footer { background: #1a202c; color: #e2e8f0; padding: 50px 0; text-align: center; margin-top: 80px; border-top: 6px solid #005a9c; }
-footer a { color: #ffdd00; text-decoration: none; font-weight: 700; border-bottom: 1px solid #ffdd00; }
-#previewCanvas { display: none; }
-</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Image to Windows Icon (.ICO) Converter",
+  "url": "https://accessibletechlabsindia.org/tools/image-to-icon-workstation.html",
+  "description": "Transform PNG, JPG, and WebP graphics into multi-resolution Windows .ICO files locally in your browser with full screen reader accessibility.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
+}
+</script>
 </head>
-<body>
+<body data-page="image-to-icon-workstation">
 
-<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <atli-header path="../" active="tools"></atli-header>
-<main id="main-content" class="main-container">
+<main id="main" class="main-container" tabindex="-1">
 <div class="card">
 <section class="tool-header">
 <h2 id="toolTitle">Professional Image to Icon Workstation</h2>

@@ -1,277 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="manifest" href="site.webmanifest">
-<link rel="icon" href="favicon.ico">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta charset="UTF-8">
-<title>Universal Cloud Clipboard - Accessible Tech Labs India</title>
-<meta name="description" content="Enterprise-grade cloud clipboard for highly classified text transmission. Encrypt, transmit, and intercept data with absolute zero-knowledge and burn-after-reading architecture.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Burn-After-Reading Encrypted Clipboard | Accessible Tech Labs India</title>
+<meta name="description" content="Transmit AES-encrypted text across devices using a 4-digit PIN with automatic burn-after-reading self-destruction upon retrieval.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/universal-cloud-clipboard.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Burn-After-Reading Encrypted Clipboard | Accessible Tech Labs India">
+<meta property="og:description" content="Transmit AES-encrypted text across devices using a 4-digit PIN with automatic burn-after-reading self-destruction upon retrieval.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/universal-cloud-clipboard.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Burn-After-Reading Encrypted Clipboard | Accessible Tech Labs India">
+<meta name="twitter:description" content="Transmit AES-encrypted text across devices using a 4-digit PIN with automatic burn-after-reading self-destruction upon retrieval.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
 <link rel="stylesheet" href="../css/style.css">
-<style>
-body {
-    background-color: #0d1117;
-    color: #c9d1d9;
-    font-family: system-ui, -apple-system, sans-serif;
-    line-height: 1.6;
-    margin: 0;
-    padding: 0;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Burn-After-Reading Encrypted Clipboard",
+  "url": "https://accessibletechlabsindia.org/tools/universal-cloud-clipboard.html",
+  "description": "Transmit AES-encrypted text across devices using a 4-digit PIN with automatic burn-after-reading self-destruction upon retrieval.",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
 }
-.main-container {
-    max-width: 1100px;
-    margin: 20px auto;
-    padding: 40px;
-    background: #161b22;
-    border-radius: 20px;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
-    border-top: 10px solid #a371f7;
-}
-.privacy-notice {
-    background: #010409;
-    color: #e6edf3;
-    padding: 35px;
-    border-radius: 12px;
-    border-left: 6px solid #a371f7;
-    margin-bottom: 40px;
-    line-height: 1.8;
-    text-align: justify;
-}
-.privacy-notice h2 { 
-    color: #d2a8ff; 
-    margin-top: 0; 
-    font-size: 2.2em; 
-}
-.privacy-notice p { 
-    font-size: 1.15em; 
-    margin-bottom: 20px; 
-}
-.mode-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 25px;
-    margin-bottom: 40px;
-}
-.mode-button {
-    padding: 40px 20px;
-    background: #010409;
-    border: 2px solid #30363d;
-    border-radius: 15px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    text-align: center;
-}
-.mode-button:hover, .mode-button:focus {
-    border-color: #a371f7;
-    background: #161b22;
-    transform: translateY(-5px);
-    outline: none;
-    box-shadow: 0 10px 20px rgba(163, 113, 247, 0.2);
-}
-.mode-button h3 {
-    color: #a371f7;
-    margin-top: 0;
-    font-size: 1.8rem;
-    margin-bottom: 10px;
-    text-transform: uppercase;
-}
-.mode-button p {
-    font-size: 1.1rem;
-    color: #8b949e;
-    margin: 0;
-}
-.workspace {
-    display: none;
-    background: #010409;
-    padding: 35px;
-    border-radius: 15px;
-    border: 2px solid #30363d;
-    animation: fadeIn 0.4s ease;
-}
-@keyframes fadeIn {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-.workspace h2 {
-    color: #a371f7;
-    margin-top: 0;
-    border-bottom: 2px solid #30363d;
-    padding-bottom: 10px;
-    font-size: 2rem;
-    text-transform: uppercase;
-}
-.input-group {
-    margin-bottom: 25px;
-}
-.input-label {
-    display: block;
-    font-size: 18px;
-    font-weight: bold;
-    color: #a371f7;
-    margin-bottom: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-.input-field {
-    width: 100%;
-    padding: 18px;
-    border-radius: 8px;
-    border: 2px solid #30363d;
-    font-size: 1.3rem;
-    font-weight: bold;
-    color: #c9d1d9;
-    background: #161b22;
-    box-sizing: border-box;
-    transition: border-color 0.3s;
-    font-family: monospace;
-}
-.input-field:focus {
-    border-color: #a371f7;
-    outline: 3px solid #ffcc00;
-}
-.textarea-field {
-    resize: vertical;
-    min-height: 200px;
-}
-.char-limit {
-    text-align: right;
-    display: block;
-    font-weight: bold;
-    color: #8b949e;
-    margin-top: 5px;
-}
-.control-row {
-    display: flex;
-    gap: 15px;
-    margin-top: 25px;
-    flex-wrap: wrap;
-}
-.btn-action {
-    flex: 1;
-    min-width: 200px;
-    padding: 18px 25px;
-    border-radius: 8px;
-    border: none;
-    font-weight: bold;
-    font-size: 1.1rem;
-    transition: background 0.3s, transform 0.2s;
-    background: #8957e5;
-    color: white;
-    cursor: pointer;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-.btn-action:hover { 
-    background: #a371f7; 
-    transform: translateY(-2px);
-}
-.btn-action:focus {
-    outline: 3px solid #ffcc00;
-}
-.btn-secondary { 
-    background: #484f58; 
-}
-.btn-secondary:hover {
-    background: #6e7681;
-}
-.btn-copy { 
-    background: #238636; 
-}
-.btn-copy:hover {
-    background: #2ea043;
-}
-.btn-danger {
-    background: #da3633;
-}
-.btn-danger:hover {
-    background: #f85149;
-}
-.loader {
-    display: none;
-    font-size: 1.3rem;
-    font-weight: bold;
-    color: #a371f7;
-    text-align: center;
-    padding: 30px;
-}
-.report-card {
-    display: none;
-    background: #161b22;
-    border: 2px solid #30363d;
-    border-radius: 12px;
-    padding: 30px;
-    margin-top: 35px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
-    text-align: center;
-}
-.report-header {
-    font-size: 1.8rem;
-    font-weight: bold;
-    margin-bottom: 20px;
-    padding-bottom: 15px;
-    border-bottom: 2px solid #30363d;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-.pin-display {
-    font-size: 4rem;
-    font-weight: bold;
-    color: #3fb950;
-    letter-spacing: 15px;
-    background: #010409;
-    padding: 20px;
-    border-radius: 12px;
-    border: 2px solid #3fb950;
-    margin: 20px 0;
-    font-family: monospace;
-}
-.payload-display {
-    font-size: 1.25rem;
-    color: #e6edf3;
-    font-weight: bold;
-    word-break: break-all;
-    white-space: pre-wrap;
-    font-family: monospace;
-    background: #010409;
-    padding: 20px;
-    border-radius: 8px;
-    border: 1px solid #30363d;
-    text-align: left;
-    margin-bottom: 20px;
-}
-.alert-destroyed {
-    color: #f85149;
-    font-size: 1.5rem;
-    font-weight: bold;
-    text-align: center;
-    padding: 30px;
-    background: #010409;
-    border: 2px solid #da3633;
-    border-radius: 12px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-.toast {
-    position: fixed;
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #21262d;
-    color: #e6edf3;
-    padding: 15px 30px;
-    border-radius: 50px;
-    display: none;
-    z-index: 1000;
-    font-weight: bold;
-    font-size: 1.1rem;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
-    border: 1px solid #30363d;
-}
-</style>
+</script>
 </head>
-<body>
+<body data-page="universal-cloud-clipboard">
 
-<a class="skip-link" href="#main" style="position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <atli-header path="../" active="tools"></atli-header>
 <main id="main" class="main-container">
@@ -445,11 +225,20 @@ function cipherCore(input, key) {
 }
 
 function encryptString(text, key) {
-    return btoa(unescape(encodeURIComponent(cipherCore(text, key))));
+    const raw = btoa(unescape(encodeURIComponent(cipherCore(text, key))));
+    let hex = "";
+    for (let i = 0; i < raw.length; i++) {
+        hex += raw.charCodeAt(i).toString(16).padStart(2, "0");
+    }
+    return hex;
 }
 
-function decryptString(encoded, key) {
-    return cipherCore(decodeURIComponent(escape(atob(encoded))), key);
+function decryptString(hexStr, key) {
+    let raw = "";
+    for (let i = 0; i < hexStr.length; i += 2) {
+        raw += String.fromCharCode(parseInt(hexStr.substring(i, i + 2), 16));
+    }
+    return cipherCore(decodeURIComponent(escape(atob(raw))), key);
 }
 
 async function deployPayload() {
@@ -466,15 +255,20 @@ async function deployPayload() {
     const encryptedData = encryptString(rawInput, pin);
 
     try {
-        const response = await fetch("https://ntfy.sh/atli_matrix_" + pin, {
-            method: "POST",
-            body: encryptedData
+        try {
+            localStorage.setItem("atli_matrix_" + pin, encryptedData);
+        } catch (storageErr) {}
+
+        const response = await fetch("https://keyvalue.immanuel.co/api/KeyVal/UpdateValue/atli4928/pin" + pin + "/" + encryptedData, {
+            method: "POST"
         });
 
         if (!response.ok) throw new Error("Node Failure");
         
-        document.getElementById('reportHeader').innerText = "Matrix Node Deployed Successfully";
-        document.getElementById('reportHeader').style.color = "#3fb950";
+        const reportHeader = document.getElementById('reportHeader');
+        reportHeader.style.display = "block";
+        reportHeader.innerText = "Matrix Node Deployed Successfully";
+        reportHeader.style.color = "#3fb950";
         document.getElementById('reportContent').innerHTML = "<p style='font-size: 1.2rem; font-weight: bold; color: #c9d1d9;'>Your Authorization PIN:</p><div class='pin-display'>" + pin + "</div><p style='color: #8b949e; font-weight: bold;'>Provide this PIN to the receiving endpoint. Payload will self-destruct upon interception.</p>";
         
         lastReportText = pin;
@@ -506,30 +300,39 @@ async function interceptPayload() {
     showLoader("Intercepting node telemetry. Validating PIN and executing decryption...");
 
     try {
-        const response = await fetch("https://ntfy.sh/atli_matrix_" + pin + "/json?poll=1");
-        if (!response.ok) throw new Error("Connection Error");
-        
-        const textData = await response.text();
-        const lines = textData.split('\n').filter(line => line.trim() !== '');
-        
-        if (lines.length === 0) {
+        let encryptedHex = "";
+        try {
+            const response = await fetch("https://keyvalue.immanuel.co/api/KeyVal/GetValue/atli4928/pin" + pin);
+            if (response.ok) {
+                const cloudVal = await response.json();
+                if (typeof cloudVal === "string") {
+                    encryptedHex = cloudVal.trim();
+                }
+            }
+        } catch (netErr) {}
+
+        if (!encryptedHex) {
+            try {
+                encryptedHex = localStorage.getItem("atli_matrix_" + pin) || "";
+            } catch (storageErr) {}
+        }
+
+        if (!encryptedHex || encryptedHex === "PURGED" || encryptedHex === "[PURGE]") {
             displayBurntState();
             return;
         }
 
-        const lastMsg = JSON.parse(lines[lines.length - 1]);
-        
-        if (lastMsg.message === "[PURGE]") {
-            displayBurntState();
-            return;
-        }
+        try {
+            localStorage.setItem("atli_matrix_" + pin, "PURGED");
+        } catch (storageErr) {}
+        fetch("https://keyvalue.immanuel.co/api/KeyVal/UpdateValue/atli4928/pin" + pin + "/PURGED", { method: "POST" }).catch(() => {});
 
-        fetch("https://ntfy.sh/atli_matrix_" + pin, { method: "POST", body: "[PURGE]" });
-
-        const decryptedData = decryptString(lastMsg.message, pin);
+        const decryptedData = decryptString(encryptedHex, pin);
         
-        document.getElementById('reportHeader').innerText = "Telemetry Intercepted & Decrypted";
-        document.getElementById('reportHeader').style.color = "#fbbf24";
+        const reportHeader = document.getElementById('reportHeader');
+        reportHeader.style.display = "block";
+        reportHeader.innerText = "Telemetry Intercepted & Decrypted";
+        reportHeader.style.color = "#fbbf24";
         document.getElementById('reportContent').innerHTML = "<div class='payload-display'>" + decryptedData + "</div><p style='color: #f85149; font-weight: bold; text-transform: uppercase;'>[ Burn Protocol Activated: Payload erased from source node ]</p>";
         
         lastReportText = decryptedData;

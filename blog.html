@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Blog, Cyber Safety & Accessibility Guides | Accessible Tech Labs India</title>
+  <meta name="description" content="Explore in-depth bilingual English and Hindi articles on cyber safety, UPI fraud defense, NVDA screen reader mastery, WCAG 2.2, and zero-knowledge privacy.">
+  <meta name="keywords" content="Accessible Tech Labs India blog, cyber safety for blind users, NVDA screen reader guide, UPI fraud defense India, zero knowledge architecture, WCAG 2.2 guide, bilingual accessibility blog">
+  <meta name="author" content="Krishna Kumar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://accessibletechlabsindia.org/blog.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Accessible Tech Labs India">
+  <meta property="og:title" content="Engineering Blog, Cyber Safety & Accessibility Guides | Accessible Tech Labs India">
+  <meta property="og:description" content="Explore in-depth bilingual English and Hindi articles on cyber safety, UPI fraud defense, NVDA screen reader mastery, WCAG 2.2, and zero-knowledge privacy.">
+  <meta property="og:url" content="https://accessibletechlabsindia.org/blog.html">
+  <meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Engineering Blog, Cyber Safety & Accessibility Guides | Accessible Tech Labs India">
+  <meta name="twitter:description" content="Explore in-depth bilingual English and Hindi articles on cyber safety, UPI fraud defense, NVDA screen reader mastery, WCAG 2.2, and zero-knowledge privacy.">
+  <meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"Accessible Tech Labs India Engineering & Cyber Safety Blog","url":"https://accessibletechlabsindia.org/blog.html","description":"Explore in-depth bilingual English and Hindi articles on cyber safety, UPI fraud defense, NVDA screen reader mastery, WCAG 2.2, and zero-knowledge privacy.","publisher":{"@type":"Organization","name":"Accessible Tech Labs India","url":"https://accessibletechlabsindia.org/"}}</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="components/header.js" defer></script>
+  <script src="components/footer.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link" data-skip-search="true" href="#blogSearch">Skip to search</a>
+  <atli-header path="" active="blog"></atli-header>
+
+  <main id="main" class="main-container" tabindex="-1">
+    <section class="hero-panel" aria-labelledby="blog-hero-title">
+      <p class="eyebrow">BILINGUAL GUIDES • ENGLISH &amp; HINDI • NATURAL VOICE AUDIO PLAYER</p>
+      <h2 id="blog-hero-title">Engineering Blog, Cyber Safety &amp; Accessibility Insights</h2>
+      <p class="lead">Comprehensive, deeply practical technical guides authored for visually impaired computer users, privacy-conscious citizens, and inclusive software engineers across India.</p>
+    </section>
+
+    <section class="card mt-lg" aria-labelledby="blog-manifesto-heading">
+      <h2 id="blog-manifesto-heading">About This Knowledge Hub &amp; Interactive Bilingual Audio Reader</h2>
+      <p>Technology empowerment requires more than tools alone; it requires clear, trustworthy, and deeply detailed engineering knowledge. Every article in the Accessible Tech Labs India Blog is authored from the ground up for screen reader users, students, banking professionals, and developers.</p>
+      <p class="mt-sm">When you open any of the long-form articles below, you will find two built-in assistive reading systems at the top of the page:</p>
+      <ul class="feature-list mt-sm">
+        <li><strong>One-Click English and Pure Hindi Switcher:</strong> Read any article in clear professional English or switch instantly to natural, human-crafted Hindi with proper language tagging so NVDA, JAWS, and TalkBack automatically switch pronunciation engines.</li>
+        <li><strong>Natural Online Voice Audio Player:</strong> Listen to any article hands-free using high-clarity neural natural voices (Neerja &amp; Prabhat for English, Swara &amp; Madhur for Hindi) with Play, Pause/Resume, 10-Second Rewind &amp; Fast-Forward, Accessible Timeline Seek Slider, Stop, Female/Male Voice Selection, and Reading Speed controls up to 2.0x.</li>
+      </ul>
+    </section>
+
+    <section class="card mt-lg" role="search" aria-labelledby="blog-search-heading">
+      <h2 id="blog-search-heading">Find an Article or Technical Guide</h2>
+      <p>Search across all bilingual articles by topic, keyword, cyber safety threat, or assistive technology workflow.</p>
+      <div class="form-group mt-md">
+        <label for="blogSearch">Search Articles by Title, Topic, or Keyword</label>
+        <div class="flex-row">
+          <input type="search" id="blogSearch" class="form-control" placeholder="e.g., UPI Fraud, NVDA, Digital Arrest, Windows 11, TalkBack, Excel, Git, Braille..." aria-describedby="blogSearchStatus">
+          <button type="button" id="blogSearchBtn" class="btn">Search</button>
+          <button type="button" id="clearBlogSearchBtn" class="btn btn-secondary" style="display: none;">Clear Search</button>
+        </div>
+      </div>
+      <p id="blogSearchStatus" aria-live="polite" aria-atomic="true" style="color: #28a745; font-weight: bold; margin-top: 15px; font-size: 1.1rem;">Showing all blog articles.</p>
+    </section>
+
+    <section class="mt-lg" aria-labelledby="blog-directory-heading">
+      <h2 id="blog-directory-heading">Browse Articles by Category</h2>
+      <div role="tablist" aria-label="Blog Article Categories" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; margin-bottom: 30px;">
+        <button type="button" role="tab" id="tab-all" aria-selected="true" aria-controls="panel-all" tabindex="0" class="btn" style="background-color: var(--primary-blue);" data-category="all">All Articles</button>
+        <button type="button" role="tab" id="tab-cyber" aria-selected="false" aria-controls="panel-all" tabindex="-1" class="btn" style="background-color: #64748b;" data-category="Cyber Safety">Cyber Safety &amp; Fraud Defense</button>
+        <button type="button" role="tab" id="tab-nvda" aria-selected="false" aria-controls="panel-all" tabindex="-1" class="btn" style="background-color: #64748b;" data-category="Screen Reader Mastery">Screen Reader &amp; NVDA Mastery</button>
+        <button type="button" role="tab" id="tab-zk" aria-selected="false" aria-controls="panel-all" tabindex="-1" class="btn" style="background-color: #64748b;" data-category="Zero-Knowledge Engineering">Zero-Knowledge &amp; WCAG Engineering</button>
+        <button type="button" role="tab" id="tab-assistive" aria-selected="false" aria-controls="panel-all" tabindex="-1" class="btn" style="background-color: #64748b;" data-category="Assistive Technology">Assistive &amp; Braille Tech</button>
+      </div>
+
+      <div id="panel-all" class="tab-panel active mt-md" role="tabpanel" tabindex="0" aria-labelledby="tab-all">
+        <div id="grid-all" class="features-grid">
+          <article class="feature-card blog-card" role="region" aria-label="Why Zero-Knowledge Client-Side Architecture Is the Future of Digital Privacy" data-category="Zero-Knowledge Engineering" data-keywords="zero knowledge architecture client side encryption webcrypto ram processing privacy">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Zero-Knowledge &amp; WCAG</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Why Zero-Knowledge Client-Side Architecture Is the Future of Digital Privacy</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Discover why traditional cloud tools expose sensitive user documents and how zero-knowledge browser-RAM execution and AES-256 WebCrypto protect visually impaired and enterprise users.</p>
+            <a href="blog/zero-knowledge-architecture-explained/zero-knowledge-architecture-explained.html" class="btn" aria-label="Read and Listen: Why Zero-Knowledge Client-Side Architecture Is the Future of Digital Privacy">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Complete UPI, Banking, and OTP Cyber Fraud Defense Guide for Screen Reader Users" data-category="Cyber Safety" data-keywords="upi fraud banking safety screen sharing scam otp voice phishing blind users india 1930">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Cyber Safety</span>
+              <span class="badge">13 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Complete UPI, Banking, and OTP Cyber Fraud Defense Guide for Screen Reader Users</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Learn practical security rules to defend against fake UPI collect requests, remote screen-sharing scams, WhatsApp APK malware, and call-forwarding USSD traps in India.</p>
+            <a href="blog/upi-and-banking-cyber-fraud-defense/upi-and-banking-cyber-fraud-defense.html" class="btn" aria-label="Read and Listen: Complete UPI, Banking, and OTP Cyber Fraud Defense Guide for Screen Reader Users">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="NVDA Screen Reader Power-User Guide: High-Speed Web Navigation and Productivity" data-category="Screen Reader Mastery" data-keywords="nvda screen reader power user shortcuts browse mode object navigation tables insert f7 ocr">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Screen Reader Mastery</span>
+              <span class="badge">14 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>NVDA Screen Reader Power-User Guide: High-Speed Web Navigation and Productivity</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Master advanced NVDA keyboard commands, single-letter browse mode navigation, Insert+F7 Elements List, 2D table reading, Object Navigation, and Windows OCR.</p>
+            <a href="blog/nvda-screen-reader-power-user-guide/nvda-screen-reader-power-user-guide.html" class="btn" aria-label="Read and Listen: NVDA Screen Reader Power-User Guide: High-Speed Web Navigation and Productivity">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Transforming Inaccessible PDFs and Visual Diagrams into Screen-Reader and Braille Workflows" data-category="Assistive Technology" data-keywords="accessible pdf conversion ocr braille blueprint brf bharati braille tactile learning">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Assistive &amp; Braille Tech</span>
+              <span class="badge">13 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Transforming Inaccessible PDFs and Visual Diagrams into Screen-Reader &amp; Braille Workflows</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">A complete practical handbook on rescuing scanned "Blank" PDFs via local OCR, extracting clean text, and compiling English and Bharati Braille .BRF files locally.</p>
+            <a href="blog/accessible-pdf-and-braille-workflows/accessible-pdf-and-braille-workflows.html" class="btn" aria-label="Read and Listen: Transforming Inaccessible PDFs and Visual Diagrams into Screen-Reader and Braille Workflows">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Endpoint and USB Hardware Security: Protecting Computers from Infected Flash Drives" data-category="Cyber Safety" data-keywords="usb security endpoint defense malware lnk shortcut virus badusb pendrive safety windows blind users">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Cyber Safety</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Endpoint and USB Hardware Security: Protecting Computers from Infected Flash Drives</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Understand how LNK shortcut trojans and BadUSB payloads spread across shared college and print-shop PCs, how to recover hidden files via attrib, and how ATL USB Protector defends you.</p>
+            <a href="blog/endpoint-usb-security-for-blind-users/endpoint-usb-security-for-blind-users.html" class="btn" aria-label="Read and Listen: Endpoint and USB Hardware Security: Protecting Computers from Infected Flash Drives">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Engineering True WCAG 2.2 Accessibility: Landmarks, Live Regions, and Keyboard Flows" data-category="Zero-Knowledge Engineering" data-keywords="wcag 2.2 aria landmarks live regions roving tabindex focus management web accessibility developers">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Zero-Knowledge &amp; WCAG</span>
+              <span class="badge">13 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Engineering True WCAG 2.2 Accessibility: Landmarks, Live Regions, and Keyboard Flows</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">An engineering deep-dive into why cosmetic accessibility overlays fail and how semantic HTML5 landmarks, roving tabindex arrow-key tabs, and ARIA live regions work.</p>
+            <a href="blog/wcag-accessibility-for-modern-developers/wcag-accessibility-for-modern-developers.html" class="btn" aria-label="Read and Listen: Engineering True WCAG 2.2 Accessibility: Landmarks, Live Regions, and Keyboard Flows">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Password Entropy, Passphrases, and Checking Dark-Web Breaches Without Exposing Secrets" data-category="Cyber Safety" data-keywords="password entropy passphrases dark web breach check k-anonymity sha1 two factor authentication">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Cyber Safety</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Password Entropy, Passphrases, and Checking Dark-Web Breaches Without Exposing Secrets</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Learn the mathematics of password entropy, how to build screen-reader-friendly 4-word passphrases, and how cryptographic k-Anonymity checks breaches privately.</p>
+            <a href="blog/password-security-and-dark-web-breach-defense/password-security-and-dark-web-breach-defense.html" class="btn" aria-label="Read and Listen: Password Entropy, Passphrases, and Checking Dark-Web Breaches Without Exposing Secrets">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Hidden EXIF Photo Metadata and Ephemeral Communication: Stopping Silent Data Leaks" data-category="Zero-Knowledge Engineering" data-keywords="exif metadata removal gps photo privacy burner email disposable stealth inbox self destruct notes">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Zero-Knowledge &amp; WCAG</span>
+              <span class="badge">11 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Hidden EXIF Photo Metadata and Ephemeral Communication: Stopping Silent Data Leaks</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Every smartphone photo carries hidden GPS coordinates and device serial numbers. Learn how to strip EXIF metadata offline and use self-destructing clipboards and stealth inboxes.</p>
+            <a href="blog/exif-metadata-and-ephemeral-communication/exif-metadata-and-ephemeral-communication.html" class="btn" aria-label="Read and Listen: Hidden EXIF Photo Metadata and Ephemeral Communication: Stopping Silent Data Leaks">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Browser-Based Visual Assistance and Offline Audio Engineering for Independent Living" data-category="Assistive Technology" data-keywords="ai visual assistant color detection lighting check light probe media downloader 400 boost imagemaster">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Assistive &amp; Braille Tech</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Browser-Based Visual Assistance and Offline Audio Engineering for Independent Living</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Explore how zero-knowledge WebRTC camera analysis and WebAudio synthesis empower blind users to inspect room lighting, identify colors, and boost lecture audio by 400%.</p>
+            <a href="blog/ai-camera-and-offline-media-accessibility/ai-camera-and-offline-media-accessibility.html" class="btn" aria-label="Read and Listen: Browser-Based Visual Assistance and Offline Audio Engineering for Independent Living">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="The Complete Roadmap to Computer Mastery, Coding, and Digital Independence for Blind Youth" data-category="Screen Reader Mastery" data-keywords="computer mastery roadmap blind students coding career touch typing insert 1 digital independence">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Screen Reader Mastery</span>
+              <span class="badge">14 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>The Complete Roadmap to Computer Mastery, Coding, and Digital Independence for Blind Youth</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">A 4-stage career and skill roadmap guiding visually impaired students in India from touch-typing and Windows mastery to VS Code software engineering.</p>
+            <a href="blog/cyber-safety-and-computer-mastery-roadmap/cyber-safety-and-computer-mastery-roadmap.html" class="btn" aria-label="Read and Listen: The Complete Roadmap to Computer Mastery, Coding, and Digital Independence for Blind Youth">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Defending Against AI Deepfake Voice Clones and Fake Digital Arrest Cyber Scams in India" data-category="Cyber Safety" data-keywords="deepfake voice cloning scam digital arrest cbi police scam 1930 chakshu cyber safety india">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Cyber Safety</span>
+              <span class="badge">13 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Defending Against AI Deepfake Voice Clones and Fake Digital Arrest Cyber Scams in India</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Learn how cybercriminals clone family voices using 5-second AI clips and stage fake CBI/Police "Digital Arrest" video calls—and the exact verification rules to defeat them.</p>
+            <a href="blog/deepfake-voice-and-digital-arrest-scam-defense/deepfake-voice-and-digital-arrest-scam-defense.html" class="btn" aria-label="Read and Listen: Defending Against AI Deepfake Voice Clones and Fake Digital Arrest Cyber Scams in India">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Safe E-Commerce Shopping and Defending Against Fake Customer Care Helpline Scams" data-category="Cyber Safety" data-keywords="fake customer care number google search scam online shopping fraud delivery cancellation otp cod parcel">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Cyber Safety</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Safe E-Commerce Shopping and Defending Against Fake Customer Care Helpline Scams</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Understand how scammers poison Google search results with fake toll-free helpline numbers, run 90%-off clone shopping sites, and steal accounts via fake delivery cancellation OTPs.</p>
+            <a href="blog/safe-online-shopping-and-customer-care-fraud-defense/safe-online-shopping-and-customer-care-fraud-defense.html" class="btn" aria-label="Read and Listen: Safe E-Commerce Shopping and Defending Against Fake Customer Care Helpline Scams">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Windows 11 Keyboard-Only Mastery: High-Speed Operating System Control Without a Mouse" data-category="Screen Reader Mastery" data-keywords="windows 11 keyboard shortcuts win x run appwiz mmsys virtual desktops clipboard history win v nvda">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Screen Reader Mastery</span>
+              <span class="badge">13 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Windows 11 Keyboard-Only Mastery: High-Speed Operating System Control Without a Mouse</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Master direct Windows 11 system administration shortcuts (Win+X, Run commands), taskbar number pinning (Win+1–9), Virtual Desktops, and multi-item Clipboard History (Win+V).</p>
+            <a href="blog/windows-11-keyboard-and-productivity-mastery/windows-11-keyboard-and-productivity-mastery.html" class="btn" aria-label="Read and Listen: Windows 11 Keyboard-Only Mastery: High-Speed Operating System Control Without a Mouse">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Android TalkBack Power-User Guide: Multi-Finger Gestures, Braille Keyboard, and Mobile Privacy" data-category="Screen Reader Mastery" data-keywords="android talkback multi finger gestures 6 dot braille keyboard hide screen curtain accessibility permissions">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Screen Reader Mastery</span>
+              <span class="badge">13 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Android TalkBack Power-User Guide: Multi-Finger Gestures, Braille Keyboard, and Mobile Privacy</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Unlock fast 2-finger and 3-finger TalkBack gestures, type at 50 WPM on the built-in 6-dot Virtual Braille Keyboard, black out your display in public with Hide Screen, and audit app permissions.</p>
+            <a href="blog/android-talkback-and-smartphone-security-guide/android-talkback-and-smartphone-security-guide.html" class="btn" aria-label="Read and Listen: Android TalkBack Power-User Guide: Multi-Finger Gestures, Braille Keyboard, and Mobile Privacy">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Mastering Microsoft Excel Formulas, Tables, and Data Auditing with NVDA and JAWS" data-category="Screen Reader Mastery" data-keywords="microsoft excel formulas nvda jaws row column headers insert shift c vlookup autosum autofit">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Screen Reader Mastery</span>
+              <span class="badge">13 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Mastering Microsoft Excel Formulas, Tables, and Data Auditing with NVDA and JAWS</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Configure automatic row and column header speech (Insert+Shift+C/R), teleport across cell ranges via F5, write SUM, IF, and VLOOKUP formulas, and auto-fit column widths via keyboard.</p>
+            <a href="blog/accessible-excel-formulas-and-data-analysis/accessible-excel-formulas-and-data-analysis.html" class="btn" aria-label="Read and Listen: Mastering Microsoft Excel Formulas, Tables, and Data Auditing with NVDA and JAWS">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Browser Privacy Hardening: Tracking Protection, Cookie Hygiene, and Phishing Defense" data-category="Zero-Knowledge Engineering" data-keywords="browser privacy hardening chrome edge firefox third party cookies fingerprinting notifications https dns">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Zero-Knowledge &amp; WCAG</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Browser Privacy Hardening: Tracking Protection, Cookie Hygiene, and Phishing Defense</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Stop third-party tracking cookies, canvas fingerprinting, and focus-hijacking notification pop-ups in Chrome, Edge, and Firefox while verifying domain authenticity via Alt+D and DNS analysis.</p>
+            <a href="blog/browser-privacy-hardening-and-tracking-defense/browser-privacy-hardening-and-tracking-defense.html" class="btn" aria-label="Read and Listen: Browser Privacy Hardening: Tracking Protection, Cookie Hygiene, and Phishing Defense">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Digital Accessibility Rights in India (RPwD Act and IS 17802) and Self-Advocacy Guide" data-category="Zero-Knowledge Engineering" data-keywords="rpwd act 2016 section 40 42 46 is 17802 rbi banking guidelines ccpd digital accessibility rights india">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Zero-Knowledge &amp; WCAG</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Digital Accessibility Rights in India (RPwD Act &amp; IS 17802) and Self-Advocacy Guide</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Understand your statutory rights under Sections 40, 42, and 46 of the RPwD Act 2016, BIS IS 17802 (WCAG 2.1 AA), and RBI banking circulars, and learn how to file effective technical audits.</p>
+            <a href="blog/digital-accessibility-rights-india-rpwd-guide/digital-accessibility-rights-india-rpwd-guide.html" class="btn" aria-label="Read and Listen: Digital Accessibility Rights in India (RPwD Act and IS 17802) and Self-Advocacy Guide">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Command Line (CLI), Git, and GitHub Engineering Workflows for Visually Impaired Developers" data-category="Assistive Technology" data-keywords="command line cli powershell bash vs code screen reader mode git github blind software developers">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Assistive &amp; Braille Tech</span>
+              <span class="badge">14 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Command Line (CLI), Git, and GitHub Engineering Workflows for Visually Impaired Developers</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Master Windows Terminal and PowerShell piping, Visual Studio Code Screen Reader Optimized Mode (Alt+F1, F8 error navigation), concise Git commands, and GitHub CLI engineering.</p>
+            <a href="blog/command-line-git-and-github-for-blind-developers/command-line-git-and-github-for-blind-developers.html" class="btn" aria-label="Read and Listen: Command Line (CLI), Git, and GitHub Engineering Workflows for Visually Impaired Developers">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Accessible Studio Audio Recording, Vocal Separation, and Spatial Audio Production on Windows" data-category="Assistive Technology" data-keywords="studio audio recording demucs ai vocal separation karaoke 8d spatial audio media composer engine blind musicians">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Assistive &amp; Braille Tech</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Accessible Studio Audio Recording, Vocal Separation, and Spatial Audio Production on Windows</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Learn hardware acoustic isolation for recording with NVDA, 100% offline Demucs AI vocal and karaoke stem extraction, scale pitch shifting, and 8D spatial audio production.</p>
+            <a href="blog/accessible-studio-audio-recording-and-ai-stems/accessible-studio-audio-recording-and-ai-stems.html" class="btn" aria-label="Read and Listen: Accessible Studio Audio Recording, Vocal Separation, and Spatial Audio Production on Windows">Read &amp; Listen to Article</a>
+          </article>
+
+          <article class="feature-card blog-card" role="region" aria-label="Creating Accessible Digital Signatures, Encrypted PDFs, and Tamper-Proof Official Documents" data-category="Assistive Technology" data-keywords="digital signature maker transparent png text to pdf aes 256 encryption legal documents blind professionals">
+            <div class="blog-meta-badge-row">
+              <span class="blog-category-tag">Assistive &amp; Braille Tech</span>
+              <span class="badge">12 Min Read • EN / HI + Audio</span>
+            </div>
+            <h3>Creating Accessible Digital Signatures, Encrypted PDFs, and Tamper-Proof Official Documents</h3>
+            <p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Generate high-resolution transparent PNG digital signatures without paper scanning, compile clean official PDFs locally, and lock identity archives inside AES-256 encrypted vaults.</p>
+            <a href="blog/digital-signatures-encrypted-pdfs-and-legal-documents/digital-signatures-encrypted-pdfs-and-legal-documents.html" class="btn" aria-label="Read and Listen: Creating Accessible Digital Signatures, Encrypted PDFs, and Tamper-Proof Official Documents">Read &amp; Listen to Article</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <atli-footer path=""></atli-footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const cards = Array.from(document.querySelectorAll(".blog-card"));
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const tabList = document.querySelector('[role="tablist"]');
+      const searchInput = document.getElementById("blogSearch");
+      const searchBtn = document.getElementById("blogSearchBtn");
+      const clearBtn = document.getElementById("clearBlogSearchBtn");
+      const statusEl = document.getElementById("blogSearchStatus");
+      let activeCategory = "all";
+      let tabFocus = 0;
+
+      function filterBlogArticles(announceSearch) {
+        const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
+        if (clearBtn) {
+          clearBtn.style.display = query.length > 0 ? "inline-flex" : "none";
+        }
+        let visibleCount = 0;
+        cards.forEach(function(card) {
+          const cat = card.getAttribute("data-category") || "";
+          const keywords = (card.getAttribute("data-keywords") || "").toLowerCase();
+          const text = card.textContent.toLowerCase();
+          const matchesCategory = activeCategory === "all" || cat === activeCategory;
+          const matchesQuery = !query || text.includes(query) || keywords.includes(query);
+          if (matchesCategory && matchesQuery) {
+            card.style.display = "flex";
+            visibleCount++;
+          } else {
+            card.style.display = "none";
+          }
+        });
+        if (statusEl && announceSearch) {
+          if (visibleCount > 0) {
+            statusEl.textContent = "Showing " + visibleCount + " of " + cards.length + " blog articles.";
+          } else {
+            statusEl.textContent = "No blog articles matched your search.";
+          }
+        }
+      }
+
+      function activateTab(targetTab) {
+        tabs.forEach(function(t) {
+          t.setAttribute("aria-selected", "false");
+          t.setAttribute("tabindex", "-1");
+          t.style.backgroundColor = "#64748b";
+        });
+        targetTab.setAttribute("aria-selected", "true");
+        targetTab.setAttribute("tabindex", "0");
+        targetTab.style.backgroundColor = "var(--primary-blue)";
+        tabFocus = tabs.indexOf(targetTab);
+        activeCategory = targetTab.getAttribute("data-category") || "all";
+        const panel = document.getElementById("panel-all");
+        if (panel) {
+          panel.setAttribute("aria-labelledby", targetTab.id);
+        }
+        filterBlogArticles(true);
+      }
+
+      tabs.forEach(function(tab) {
+        tab.addEventListener("click", function(e) {
+          activateTab(e.currentTarget);
+        });
+      });
+
+      if (tabList) {
+        tabList.addEventListener("keydown", function(e) {
+          if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+            e.preventDefault();
+            tabs[tabFocus].setAttribute("tabindex", "-1");
+            if (e.key === "ArrowRight") {
+              tabFocus++;
+              if (tabFocus >= tabs.length) {
+                tabFocus = 0;
+              }
+            } else if (e.key === "ArrowLeft") {
+              tabFocus--;
+              if (tabFocus < 0) {
+                tabFocus = tabs.length - 1;
+              }
+            }
+            tabs[tabFocus].setAttribute("tabindex", "0");
+            tabs[tabFocus].focus();
+            activateTab(tabs[tabFocus]);
+          } else if (e.key === "Home") {
+            e.preventDefault();
+            tabs[tabFocus].setAttribute("tabindex", "-1");
+            tabFocus = 0;
+            tabs[tabFocus].setAttribute("tabindex", "0");
+            tabs[tabFocus].focus();
+            activateTab(tabs[tabFocus]);
+          } else if (e.key === "End") {
+            e.preventDefault();
+            tabs[tabFocus].setAttribute("tabindex", "-1");
+            tabFocus = tabs.length - 1;
+            tabs[tabFocus].setAttribute("tabindex", "0");
+            tabs[tabFocus].focus();
+            activateTab(tabs[tabFocus]);
+          }
+        });
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener("input", function() {
+          filterBlogArticles(true);
+        });
+        searchInput.addEventListener("keydown", function(e) {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            filterBlogArticles(true);
+          }
+        });
+      }
+      if (searchBtn) {
+        searchBtn.addEventListener("click", function() {
+          filterBlogArticles(true);
+        });
+      }
+      if (clearBtn) {
+        clearBtn.addEventListener("click", function() {
+          if (searchInput) {
+            searchInput.value = "";
+            searchInput.focus();
+          }
+          filterBlogArticles(true);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

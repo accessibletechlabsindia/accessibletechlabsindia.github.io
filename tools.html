@@ -2,20 +2,56 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Tools - Accessible Tech Labs India</title>
-<link rel="stylesheet" href="css/style.css">
-<meta name="description" content="Access a powerful suite of professional web tools at Accessible Tech Labs India. From secure PDF utilities to smart assistive tools, we provide easy and private digital solutions.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+<title>Free Zero-Knowledge Web Tools | Accessible Tech Labs India</title>
+<meta name="description" content="Access free, screen-reader accessible, zero-knowledge web tools at Accessible Tech Labs India for PDF, Braille, OCR, security, and network analysis.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
 <meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools.html">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Free Zero-Knowledge Web Tools | Accessible Tech Labs India">
+<meta property="og:description" content="Access free, screen-reader accessible, zero-knowledge web tools at Accessible Tech Labs India for PDF, Braille, OCR, security, and network analysis.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Zero-Knowledge Web Tools | Accessible Tech Labs India">
+<meta name="twitter:description" content="Access free, screen-reader accessible, zero-knowledge web tools at Accessible Tech Labs India for PDF, Braille, OCR, security, and network analysis.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Free Zero-Knowledge Web Tools",
+  "url": "https://accessibletechlabsindia.org/tools.html",
+  "description": "Access free, screen-reader accessible, zero-knowledge web tools at Accessible Tech Labs India for PDF, Braille, OCR, security, and network analysis.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  }
+}
+</script>
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" data-skip-search="true" href="#toolSearch">Skip to search</a>
 <atli-header path="" active="tools"></atli-header>
-<main id="main" class="main-container">
+<main id="main" class="main-container" tabindex="-1">
 
 <section class="voluntary-box" aria-labelledby="manifesto-heading">
 <h2 id="manifesto-heading" class="mt-0">Our Privacy Promise & Technology</h2>
@@ -24,13 +60,13 @@ At Accessible Tech Labs India, we believe that true digital independence is buil
 </p>
 </section>
 
-<section class="card">
-<h2 class="section-header mt-0">Intelligent Tool Search</h2>
+<section class="card" role="search" aria-labelledby="tool-search-heading">
+<h2 id="tool-search-heading" class="section-header mt-0">Intelligent Tool Search</h2>
 <label for="toolSearch" style="display: block; font-weight: bold; margin-bottom: 10px; color: var(--primary-blue);">Type here to search for any tool...</label>
-<input type="text" id="toolSearch" placeholder="Search tools..." aria-label="Search tools">
+<input type="search" id="toolSearch" placeholder="Search tools..." aria-label="Search tools">
 <div style="margin-top: 20px;">
 <button class="btn" onclick="executeSearch()">Search</button>
-<button class="btn" onclick="clearToolSearch()" style="background-color: #64748b; margin-left: 10px;">Clear Search</button>
+<button class="btn" id="clearToolSearchBtn" onclick="clearToolSearch()" style="background-color: #64748b; margin-left: 10px; display: none;">Clear Search</button>
 </div>
 <p id="toolSearchStatus" aria-live="polite" style="color: #28a745; font-weight: bold; margin-top: 15px; font-size: 1.1rem;"></p>
 </section>
@@ -46,7 +82,163 @@ At Accessible Tech Labs India, we believe that true digital independence is buil
 </div>
 
 <div id="panel-all" role="tabpanel" tabindex="0" aria-labelledby="tab-all" aria-hidden="false">
-<div class="features-grid" id="grid-all"></div>
+<div class="features-grid" id="grid-all">
+<div class="feature-card" role="region" aria-label="Age &amp; Birthday Calculator tool">
+<h3>Age &amp; Birthday Calculator</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Calculate your exact chronological age in years, months, and days with absolute precision. This personalized dashboard tracks your life milestones and upcoming birthdays, delivering lightning-fast, accessible date analytics directly in your browser.</p>
+<a href="tools/age-calculator.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Braille Document Creator tool">
+<h3>Braille Document Creator</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Instantly translate plain English or Hindi text into professional Grade 1 Braille. This tool generates universally compatible .BRF files ready for electronic Braille displays and embossers, ensuring perfect formatting and complete data privacy.</p>
+<a href="tools/braille-blueprint-compiler.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Digital Signature Maker tool">
+<h3>Digital Signature Maker</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Create high-resolution, transparent PNG signatures locally without the need for physical scanning. This typographical generator eliminates background removal barriers, allowing you to digitally sign legal documents and PDFs securely and independently.</p>
+<a href="tools/digital-signature-generator.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Email Hack Checker tool">
+<h3>Email Hack Checker</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Find out immediately if your personal email address has been compromised in any known dark web leak or public data breach. This enterprise-grade threat intelligence scanner checks your email integrity while maintaining strict zero-knowledge privacy.</p>
+<a href="tools/global-osint-radar.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Fake Data Generator tool">
+<h3>Fake Data Generator</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Generate highly realistic, mathematically valid synthetic user profiles, including names and addresses. This tool provides safe mock data structures for enterprise QA, software testing, and penetration testing without exposing real user information.</p>
+<a href="tools/synthetic-identity-engine.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="File Hidden Info Viewer tool">
+<h3>File Hidden Info Viewer</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Uncover hidden digital footprints embedded within your image and media files. This extreme metadata viewer performs deep byte-level scanning to extract EXIF data, camera details, and software signatures entirely offline for total forensic transparency.</p>
+<a href="tools/extreme-metadata-viewer.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="GitHub Profile Analyzer tool">
+<h3>GitHub Profile Analyzer</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Execute zero-knowledge scans to extract public software engineering telemetry from any GitHub developer. This reconnaissance engine parses repository metrics and professional footprints securely, providing actionable intelligence without tracking your requests.</p>
+<a href="tools/github-intelligence.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Image Format Converter tool">
+<h3>Image Format Converter</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Convert your pictures between popular formats like JPG, PNG, and WebP losslessly. You can process single images or resize entire folders in bulk. The tool generates an organized ZIP archive entirely in your browser to protect your privacy.</p>
+<a href="tools/professional-image-converter.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Image to Icon Maker tool">
+<h3>Image to Icon Maker</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Transform your standard graphics into production-ready computer icons (.ico). This professional workstation scales your images into high-fidelity icons for Windows folders and applications, delivering perfect transparency and quality securely.</p>
+<a href="tools/image-to-icon-workstation.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Image to PDF Converter tool">
+<h3>Image to PDF Converter</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Compile multiple images, scanned pages, or screenshots into a single, high-quality PDF document. The process happens entirely on your device, guaranteeing perfect layout retention and absolute privacy for your personal or professional visual data.</p>
+<a href="tools/image-to-pdf.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Image to Text Reader (OCR) tool">
+<h3>Image to Text Reader (OCR)</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Extract readable text from images, screenshots, and scanned documents effortlessly. Using advanced Optical Character Recognition, this tool processes visual data locally to ensure your sensitive documents remain private while making the text fully accessible.</p>
+<a href="tools/image-to-text.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="IP Location Tracker tool">
+<h3>IP Location Tracker</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Pinpoint the exact geographical coordinates and network details of any IP address. This advanced forensic radar identifies ISP routing, VPN usage, and potential proxy threats with absolute zero-knowledge privacy, keeping your investigative queries untraceable.</p>
+<a href="tools/network-threat-locator.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Language Translator tool">
+<h3>Language Translator</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Translate text and documents across more than 100 global languages instantly. This high-performance linguistic suite provides accurate, real-time translations with a clean, accessible interface, helping you overcome language barriers securely and easily.</p>
+<a href="tools/translator.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Live Weather Forecast tool">
+<h3>Live Weather Forecast</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Access precise, real-time meteorological data and detailed atmospheric forecasts for any global location. This telemetry radar delivers accurate weather tracking through a highly accessible interface, ensuring you stay informed safely and effortlessly.</p>
+<a href="tools/weather-telemetry.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Password Strength Checker tool">
+<h3>Password Strength Checker</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Verify if your password is safe or has been exposed in global data breaches. This tool uses advanced k-Anonymity cryptographic protocols to check your password's integrity completely offline, guaranteeing your credential is never transmitted or stolen.</p>
+<a href="tools/password-checker.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="PDF File Combiner tool">
+<h3>PDF File Combiner</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Merge multiple PDF documents into one organized file securely on your own device. There are no file uploads to external servers, ensuring your private reports, notes, and official documents remain completely confidential and safe from online tracking.</p>
+<a href="tools/pdf-merger.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="PDF Reader &amp; Speaker tool">
+<h3>PDF Reader &amp; Speaker</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Experience unrestricted document reading with our fully accessible PDF viewer. Designed for blind and low-vision users, it offers automatic page announcements, high-contrast modes, and seamless text-to-speech reading directly within your web browser.</p>
+<a href="tools/pdf-reader.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="PDF to Image Converter tool">
+<h3>PDF to Image Converter</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Extract high-resolution graphics from any PDF file instantly. This secure web utility converts every page of your PDF into crisp, individual PNG images, packaging them neatly into a downloadable ZIP file without compromising your document's privacy.</p>
+<a href="tools/pdf-to-image.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="PDF to Text Extractor tool">
+<h3>PDF to Text Extractor</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Convert complex PDF documents into clean, easily readable plain text. This high-speed tool extracts information accurately while maintaining paragraph structure, allowing you to study, edit, and copy content flawlessly using any screen reader.</p>
+<a href="tools/pdf-to-text.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Private Video &amp; Audio Chat tool">
+<h3>Private Video &amp; Audio Chat</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Communicate securely with encrypted peer-to-peer video, audio, and text messaging. This zero-knowledge WebRTC platform ensures absolute privacy with no centralized data storage, telemetry, or surveillance, keeping your conversations completely confidential.</p>
+<a href="tools/Sovereign-Nexus/sovereign-webrtc-nexus.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="QR Code Maker &amp; Scanner tool">
+<h3>QR Code Maker &amp; Scanner</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Generate highly secure QR codes for websites, UPI payments, and WiFi networks, or scan existing codes using your camera. All cryptographic generation and optical decoding happen locally, ensuring your sensitive links and data remain 100% private.</p>
+<a href="tools/professional-qr-suite.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Secure File Sharing tool">
+<h3>Secure File Sharing</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Deploy large, classified files up to 1GB securely via our cloud payload transfer matrix. This tool generates encrypted, direct-access links for untraceable digital distribution, featuring zero-knowledge retention and automatic file destruction capabilities.</p>
+<a href="tools/global-payload-drop.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Secure File Vault tool">
+<h3>Secure File Vault</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Lock and hide your sensitive files inside your browser using military-grade AES-256 encryption. This zero-knowledge vault requires your unique password to encrypt and decrypt data, ensuring absolute security against hackers and unauthorized access.</p>
+<a href="tools/crypto-vault.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Secure Text Clipboard tool">
+<h3>Secure Text Clipboard</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Share secret text messages and sensitive strings instantly between devices using a secure 4-digit PIN. This cryptographic text vault features an automatic self-destruction mechanism upon retrieval to guarantee absolute data sovereignty and confidentiality.</p>
+<a href="tools/universal-cloud-clipboard.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Standard Calculator tool">
+<h3>Standard Calculator</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">A fast, reliable, and simple calculator designed specifically for screen reader users. It removes visual clutter and provides instant, accurate voice feedback for all mathematical operations, ensuring a smooth and highly accessible calculation experience.</p>
+<a href="tools/calculator.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Temporary Email Generator tool">
+<h3>Temporary Email Generator</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Deploy an untraceable, temporary email address instantly. This stealth inbox is perfect for securely receiving OTP verifications and shielding your primary email from spam, promotional tracking, and unwanted surveillance across the internet.</p>
+<a href="tools/stealth-inbox-generator.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Text File Combiner tool">
+<h3>Text File Combiner</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Easily merge multiple plain text (.txt) files into a single, unified document. This lightweight and secure browser tool helps you organize notes, logs, or written content quickly, ensuring your data never leaves your personal computer.</p>
+<a href="tools/txt-merger.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Text to Image Converter tool">
+<h3>Text to Image Converter</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Create professional visual content from plain text or bulk text files. This tool helps you generate clean, readable image files customized for easy sharing on social media or professional platforms, all processed securely on your own device.</p>
+<a href="tools/text-to-image.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Text to PDF Converter tool">
+<h3>Text to PDF Converter</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Instantly generate professional PDF documents from plain text files or typed notes. This secure, offline tool allows you to create clean, well-formatted PDFs without any complex software, perfect for creating quick reports and shareable documents.</p>
+<a href="tools/text-to-pdf.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Website Accessibility Checker tool">
+<h3>Website Accessibility Checker</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Evaluate web source code against strict WCAG accessibility rules and technical SEO standards. This deep-scan auditing engine inspects files line-by-line locally in your browser, helping developers build more inclusive and compliant digital experiences.</p>
+<a href="tools/advanced-compliance-guardian.html" class="btn">Open Tool</a>
+</div>
+<div class="feature-card" role="region" aria-label="Website Network Analyzer tool">
+<h3>Website Network Analyzer</h3>
+<p class="justify-text" style="flex-grow: 1; margin-bottom: 20px;">Extract deep DNS routing records, network topology, and server telemetry for any target domain. This enterprise-grade domain intelligence utility provides cybersecurity professionals with a zero-knowledge workstation to dissect network architecture safely.</p>
+<a href="tools/dns-analyzer.html" class="btn">Open Tool</a>
+</div>
+</div>
 </div>
 
 <div id="panel-assistive" role="tabpanel" tabindex="0" aria-labelledby="tab-assistive" aria-hidden="true">
@@ -81,7 +273,6 @@ const toolsData = [
     { title: "Standard Calculator", category: "assistive", desc: "A fast, reliable, and simple calculator designed specifically for screen reader users. It removes visual clutter and provides instant, accurate voice feedback for all mathematical operations, ensuring a smooth and highly accessible calculation experience.", link: "tools/calculator.html" },
     { title: "PDF Reader & Speaker", category: "assistive", desc: "Experience unrestricted document reading with our fully accessible PDF viewer. Designed for blind and low-vision users, it offers automatic page announcements, high-contrast modes, and seamless text-to-speech reading directly within your web browser.", link: "tools/pdf-reader.html" },
     { title: "Braille Document Creator", category: "assistive", desc: "Instantly translate plain English or Hindi text into professional Grade 1 Braille. This tool generates universally compatible .BRF files ready for electronic Braille displays and embossers, ensuring perfect formatting and complete data privacy.", link: "tools/braille-blueprint-compiler.html" },
-    { title: "Live Camera Assistant", category: "assistive", desc: "Turn your device camera into an intelligent sensory guide. This real-time assistant detects object colors, reads physical documents aloud using advanced OCR, and translates room brightness into audio tones to help you navigate your surroundings independently.", link: "tools/universal-visual-assistant.html" },
     { title: "PDF File Combiner", category: "docs", desc: "Merge multiple PDF documents into one organized file securely on your own device. There are no file uploads to external servers, ensuring your private reports, notes, and official documents remain completely confidential and safe from online tracking.", link: "tools/pdf-merger.html" },
     { title: "PDF to Text Extractor", category: "docs", desc: "Convert complex PDF documents into clean, easily readable plain text. This high-speed tool extracts information accurately while maintaining paragraph structure, allowing you to study, edit, and copy content flawlessly using any screen reader.", link: "tools/pdf-to-text.html" },
     { title: "Text to PDF Converter", category: "docs", desc: "Instantly generate professional PDF documents from plain text files or typed notes. This secure, offline tool allows you to create clean, well-formatted PDFs without any complex software, perfect for creating quick reports and shareable documents.", link: "tools/text-to-pdf.html" },
@@ -131,6 +322,8 @@ function initializeGrids() {
         network: document.getElementById('grid-network'),
         daily: document.getElementById('grid-daily')
     };
+
+    Object.values(grids).forEach(g => { if (g) g.innerHTML = ""; });
 
     toolsData.sort((a, b) => a.title.localeCompare(b.title)).forEach(tool => {
         const cardHTML = createCardHTML(tool);
@@ -192,6 +385,7 @@ function changeTabs(e) {
     grandparent.querySelector(`#${target.getAttribute("aria-controls")}`).setAttribute("aria-hidden", false);
     
     document.getElementById("toolSearch").value = "";
+    document.getElementById("clearToolSearchBtn").style.display = "none";
     showAllCardsInActivePanel();
     document.getElementById("toolSearchStatus").innerText = "";
 }
@@ -241,9 +435,15 @@ function executeSearch() {
 
 function clearToolSearch() {
     document.getElementById("toolSearch").value = "";
+    document.getElementById("clearToolSearchBtn").style.display = "none";
     showAllCardsInActivePanel();
     document.getElementById("toolSearchStatus").innerText = "Search cleared. All tools visible.";
+    document.getElementById("toolSearch").focus();
 }
+
+document.getElementById("toolSearch").addEventListener("input", function(e) {
+    document.getElementById("clearToolSearchBtn").style.display = e.target.value.trim().length > 0 ? "inline-block" : "none";
+});
 
 document.getElementById("toolSearch").addEventListener("keydown", function(e) {
     if (e.key === "Enter") {

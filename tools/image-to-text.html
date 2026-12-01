@@ -2,49 +2,55 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Advanced Image to Text OCR - Accessible Tech Labs India</title>
-<meta name="description" content="Extract text from images effortlessly with our advanced web-based Optical Character Recognition (OCR) engine. Fast, accurate, and completely optimized for seamless accessibility.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Image to Text OCR Reader | Accessible Tech Labs India</title>
+<meta name="description" content="Extract readable text from images, scanned pages, and screenshots locally in your browser using client-side Optical Character Recognition.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/image-to-text.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Accessible Image to Text OCR Reader | Accessible Tech Labs India">
+<meta property="og:description" content="Extract readable text from images, scanned pages, and screenshots locally in your browser using client-side Optical Character Recognition.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/image-to-text.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accessible Image to Text OCR Reader | Accessible Tech Labs India">
+<meta name="twitter:description" content="Extract readable text from images, scanned pages, and screenshots locally in your browser using client-side Optical Character Recognition.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
 <link rel="stylesheet" href="../css/style.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/tesseract.js/4.1.1/tesseract.min.js"></script>
-<style>
-#textPreview {
-    width: 100%;
-    height: 350px;
-    margin-top: 20px;
-    padding: 15px;
-    border: 2px solid #005a9c;
-    border-radius: 8px;
-    background: #ffffff;
-    overflow-y: auto;
-    white-space: pre-wrap;
-    display: none;
-    font-family: inherit;
-    font-size: 1.1rem;
-    line-height: 1.6;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Accessible Image to Text OCR Reader",
+  "url": "https://accessibletechlabsindia.org/tools/image-to-text.html",
+  "description": "Extract readable text from images, scanned pages, and screenshots locally in your browser using client-side Optical Character Recognition.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
 }
-#textPreview:focus {
-    outline: 3px solid #ffbf00;
-}
-.control-group {
-    background: #f8f9fa;
-    padding: 20px;
-    border-radius: 10px;
-    border-left: 5px solid #005a9c;
-    margin-bottom: 20px;
-}
-.action-buttons {
-    display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap;
-}
-#imgPreview {
-    max-width: 100%; max-height: 300px; display: none; margin: 15px 0; border: 1px solid #ddd; border-radius: 4px;
-}
-progress {
-    width: 100%; height: 25px; display: none; margin: 10px 0;
-}
-</style>
+</script>
 </head>
-<body>
+<body data-page="image-to-text">
 
 <a class="skip-link" href="#main">Skip to main content</a>
 

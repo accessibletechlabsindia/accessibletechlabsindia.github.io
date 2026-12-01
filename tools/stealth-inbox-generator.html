@@ -1,264 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="manifest" href="site.webmanifest">
-<link rel="icon" href="favicon.ico">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta charset="UTF-8">
-<title>Stealth Ephemeral Inbox Engine - Accessible Tech Labs India</title>
-<meta name="description" content="Enterprise-grade disposable burner email generator designed for absolute identity obfuscation, zero-knowledge privacy, and spam prevention.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stealth Temporary Burner Email Inbox | Accessible Tech Labs India</title>
+<meta name="description" content="Generate an instant disposable email inbox to receive verification OTPs and protect your real identity from spam and online tracking.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/stealth-inbox-generator.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Stealth Temporary Burner Email Inbox | Accessible Tech Labs India">
+<meta property="og:description" content="Generate an instant disposable email inbox to receive verification OTPs and protect your real identity from spam and online tracking.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/stealth-inbox-generator.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stealth Temporary Burner Email Inbox | Accessible Tech Labs India">
+<meta name="twitter:description" content="Generate an instant disposable email inbox to receive verification OTPs and protect your real identity from spam and online tracking.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
 <link rel="stylesheet" href="../css/style.css">
-<style>
-body {
-    background-color: #f4f7f6;
-    color: #333333;
-    font-family: system-ui, -apple-system, sans-serif;
-    line-height: 1.6;
-    margin: 0;
-    padding: 0;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Stealth Temporary Burner Email Inbox",
+  "url": "https://accessibletechlabsindia.org/tools/stealth-inbox-generator.html",
+  "description": "Generate an instant disposable email inbox to receive verification OTPs and protect your real identity from spam and online tracking.",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
 }
-.main-container {
-    max-width: 1000px;
-    margin: 20px auto;
-    padding: 40px;
-    background: #ffffff;
-    border-radius: 20px;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-    border-top: 10px solid #005a9c;
-}
-.privacy-notice {
-    background: #1e1e1e;
-    color: #f8f9fa;
-    padding: 35px;
-    border-radius: 12px;
-    border-left: 6px solid #005a9c;
-    margin-bottom: 30px;
-    line-height: 1.8;
-    text-align: justify;
-}
-.privacy-notice h2 { 
-    color: #00aaff; 
-    margin-top: 0; 
-    font-size: 2em; 
-}
-.privacy-notice p { 
-    font-size: 1.15em; 
-    margin-bottom: 20px; 
-}
-.init-btn-container {
-    text-align: center;
-    margin-bottom: 40px;
-}
-.workspace {
-    display: none;
-    animation: fadeIn 0.4s ease;
-    background: #f8f9fa;
-    padding: 35px;
-    border-radius: 15px;
-    border: 2px solid #e9ecef;
-}
-@keyframes fadeIn {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-.workspace h2 {
-    color: #005a9c;
-    margin-top: 0;
-    border-bottom: 2px solid #dee2e6;
-    padding-bottom: 10px;
-}
-.reassurance-text {
-    background: #eef4ff;
-    color: #004477;
-    padding: 15px 20px;
-    border-radius: 8px;
-    border-left: 4px solid #005a9c;
-    font-size: 1.1rem;
-    font-weight: bold;
-    margin-bottom: 25px;
-}
-.input-group {
-    margin-bottom: 25px;
-}
-.input-label {
-    display: block;
-    font-size: 18px;
-    font-weight: bold;
-    color: #005a9c;
-    margin-bottom: 10px;
-}
-.input-field {
-    width: 100%;
-    padding: 15px;
-    border-radius: 8px;
-    border: 2px solid #dee2e6;
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: #005a9c;
-    background: #ffffff;
-    cursor: pointer;
-    box-sizing: border-box;
-}
-.input-field:focus {
-    border-color: #005a9c;
-    outline: 2px solid #005a9c;
-}
-.email-display-wrapper {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    align-items: center;
-    margin-bottom: 20px;
-    background: #ffffff;
-    padding: 20px;
-    border-radius: 8px;
-    border: 2px dashed #005a9c;
-}
-.email-text {
-    flex: 1;
-    font-size: 1.8rem;
-    font-weight: bold;
-    color: #238636;
-    word-break: break-all;
-}
-.btn-action {
-    padding: 15px 30px;
-    border-radius: 8px;
-    border: none;
-    font-weight: bold;
-    font-size: 18px;
-    transition: background 0.3s, transform 0.2s;
-    background: #005a9c;
-    color: white;
-    cursor: pointer;
-}
-.btn-action:hover { 
-    background: #004477; 
-    transform: translateY(-2px);
-}
-.btn-action:focus {
-    outline: 3px solid #ffcc00;
-}
-.btn-copy { 
-    background: #28a745; 
-}
-.btn-copy:hover {
-    background: #218838;
-}
-.btn-secondary { 
-    background: #6c757d; 
-}
-.btn-secondary:hover {
-    background: #5a6268;
-}
-.btn-danger {
-    background: #dc3545;
-}
-.btn-danger:hover {
-    background: #c82333;
-}
-.control-row {
-    display: flex;
-    gap: 15px;
-    margin-top: 20px;
-    flex-wrap: wrap;
-}
-.inbox-card {
-    display: none;
-    background: #ffffff;
-    border: 2px solid #dee2e6;
-    border-radius: 12px;
-    padding: 25px;
-    margin-top: 30px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-}
-.inbox-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 2px solid #f8f9fa;
-    padding-bottom: 10px;
-    margin-bottom: 20px;
-}
-.inbox-header h3 {
-    margin: 0;
-    font-size: 1.5rem;
-    color: #005a9c;
-}
-.inbox-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-.inbox-item {
-    padding: 15px;
-    border: 1px solid #e9ecef;
-    border-radius: 8px;
-    margin-bottom: 10px;
-    cursor: pointer;
-    transition: background 0.2s;
-    background: #f8f9fa;
-}
-.inbox-item:hover, .inbox-item:focus {
-    background: #eef4ff;
-    border-color: #005a9c;
-    outline: 2px solid #ffcc00;
-}
-.inbox-item strong {
-    display: block;
-    font-size: 1.1rem;
-    color: #333;
-}
-.inbox-item span {
-    display: block;
-    font-size: 0.95rem;
-    color: #6c757d;
-    margin-top: 5px;
-}
-.message-view {
-    display: none;
-    background: #eef4ff;
-    border: 2px solid #005a9c;
-    border-radius: 12px;
-    padding: 25px;
-    margin-top: 20px;
-}
-.message-meta {
-    border-bottom: 1px solid #b8daff;
-    padding-bottom: 15px;
-    margin-bottom: 15px;
-}
-.message-body {
-    font-size: 1.1rem;
-    color: #333;
-    line-height: 1.6;
-    word-break: break-word;
-}
-.loader {
-    display: none;
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: #005a9c;
-    text-align: center;
-    padding: 20px;
-}
-.domain-config {
-    display: none;
-    text-align: left;
-    max-width: 600px;
-    margin: 0 auto;
-    background: #ffffff;
-    padding: 30px;
-    border-radius: 15px;
-    border: 2px solid #dee2e6;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
-}
-</style>
+</script>
 </head>
-<body>
+<body data-page="stealth-inbox-generator">
 
-<a class="skip-link" href="#main" style="position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 <atli-header path="../" active="tools"></atli-header>
 <main id="main" class="main-container">
 
@@ -340,6 +133,16 @@ let currentPassword = "";
 let currentToken = "";
 let inboxInterval = null;
 
+const stealthDomains = [
+    "guerrillamailblock.com",
+    "guerrillamail.com",
+    "guerrillamail.net",
+    "guerrillamail.org",
+    "grr.la",
+    "pokemail.net",
+    "spam4.me"
+];
+
 function announce(msg) {
     const sr = document.getElementById('srAnnouncer');
     sr.innerText = "";
@@ -372,18 +175,20 @@ async function fetchNetworkNodes() {
     showLoader("Scanning global network for active cryptographic nodes...");
     
     try {
-        const res = await fetch("https://api.mail.tm/domains");
+        const res = await fetch("https://api.guerrillamail.com/ajax.php?f=get_email_address");
         if (!res.ok) throw new Error("Domain network unreachable");
         const data = await res.json();
+        if (data && data.sid_token) {
+            currentToken = data.sid_token;
+        }
         
         const select = document.getElementById('providerSelect');
         select.innerHTML = "";
-        const domains = data["hydra:member"];
         
-        for (let i = 0; i < domains.length; i++) {
+        for (let i = 0; i < stealthDomains.length; i++) {
             const opt = document.createElement('option');
-            opt.value = domains[i].domain;
-            opt.innerText = "@" + domains[i].domain + " (Secure Node)";
+            opt.value = stealthDomains[i];
+            opt.innerText = "@" + stealthDomains[i] + " (Secure Node)";
             select.appendChild(opt);
         }
         
@@ -394,7 +199,7 @@ async function fetchNetworkNodes() {
         
     } catch (err) {
         hideLoader();
-        alert("Network Engine Exception: Unable to connect to global servers.");
+        announce("Network Engine Exception: Unable to connect to global servers.");
         document.getElementById('initContainer').style.display = 'block';
     }
 }
@@ -404,44 +209,36 @@ async function generateBurnerEmail() {
     const workspace = document.getElementById('workspaceArea');
     workspace.style.display = 'block';
     
-    const selectedDomain = document.getElementById('providerSelect').value;
+    const selectedDomain = document.getElementById('providerSelect').value || stealthDomains[0];
     showLoader("Generating ephemeral identity on " + selectedDomain + "...");
 
     try {
-        currentPassword = generateRandomString(16);
-        currentEmail = generateRandomString(12) + "@" + selectedDomain;
+        const userHandle = "atli" + generateRandomString(8);
+        let tokenParam = currentToken ? "&sid_token=" + encodeURIComponent(currentToken) : "";
+        const setRes = await fetch("https://api.guerrillamail.com/ajax.php?f=set_email_user&email_user=" + encodeURIComponent(userHandle) + "&lang=en" + tokenParam);
+        if (!setRes.ok) throw new Error("Account Creation Failed");
 
-        const accRes = await fetch("https://api.mail.tm/accounts", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ address: currentEmail, password: currentPassword })
-        });
-        if (!accRes.ok) throw new Error("Account Creation Failed");
+        const setData = await setRes.json();
+        if (setData && setData.sid_token) {
+            currentToken = setData.sid_token;
+        }
 
-        const tokenRes = await fetch("https://api.mail.tm/token", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ address: currentEmail, password: currentPassword })
-        });
-        if (!tokenRes.ok) throw new Error("Token Generation Failed");
-        
-        const tokenData = await tokenRes.json();
-        currentToken = tokenData.token;
+        const resolvedUser = (setData && setData.email_addr) ? setData.email_addr.split('@')[0] : userHandle;
+        currentEmail = resolvedUser + "@" + selectedDomain;
 
         document.getElementById('generatedEmailDisplay').innerText = currentEmail;
-        
         document.getElementById('inboxCard').style.display = "block";
         document.getElementById('workspaceTitle').focus();
         
         hideLoader();
         announce("Stealth inbox generated successfully. Your temporary address is ready for use.");
         
-        refreshInbox();
+        await refreshInbox();
+        if (inboxInterval) clearInterval(inboxInterval);
         inboxInterval = setInterval(refreshInbox, 15000);
 
     } catch (err) {
         hideLoader();
-        alert("Network Engine Exception: Unable to generate identity. Please check your internet connection.");
         announce("Error: Unable to generate identity.");
         document.getElementById('domainConfigArea').style.display = 'block';
     }
@@ -465,13 +262,20 @@ async function refreshInbox() {
     if (!currentToken) return;
 
     try {
-        const response = await fetch("https://api.mail.tm/messages", {
-            headers: { "Authorization": "Bearer " + currentToken }
-        });
+        const response = await fetch("https://api.guerrillamail.com/ajax.php?f=get_email_list&offset=0&sid_token=" + encodeURIComponent(currentToken));
         if (!response.ok) throw new Error("Inbox Fetch Failed");
         
         const data = await response.json();
-        const messages = data["hydra:member"];
+        const rawMessages = (data && Array.isArray(data.list)) ? data.list : [];
+        const messages = rawMessages.filter(msg => {
+            const idStr = String(msg.mail_id || "");
+            const fromLower = String(msg.mail_from || "").toLowerCase();
+            const subjLower = String(msg.mail_subject || "").toLowerCase();
+            if (idStr === "1" || fromLower.includes("no-reply@guerrillamail.com") || subjLower.includes("welcome to guerrilla mail")) {
+                return false;
+            }
+            return true;
+        });
         const list = document.getElementById('inboxList');
         list.innerHTML = "";
 
@@ -481,11 +285,12 @@ async function refreshInbox() {
             let listHTML = "";
             for (let i = 0; i < messages.length; i++) {
                 const msg = messages[i];
-                const fromAddr = msg.from.address || msg.from;
-                const subj = msg.subject || "No Subject";
-                const dateStr = new Date(msg.createdAt).toLocaleString();
+                const msgId = msg.mail_id;
+                const fromAddr = msg.mail_from || "Unknown Sender";
+                const subj = msg.mail_subject || "No Subject";
+                const dateStr = msg.mail_date || new Date(Number(msg.mail_timestamp || 0) * 1000).toLocaleString();
                 
-                listHTML += "<li class=\"inbox-item\" tabindex=\"0\" onclick=\"readMessage('" + msg.id + "')\" onkeypress=\"if(event.key==='Enter') readMessage('" + msg.id + "')\" aria-label=\"Message from " + fromAddr + ", Subject: " + subj + "\">" +
+                listHTML += "<li class=\"inbox-item\" tabindex=\"0\" onclick=\"readMessage('" + msgId + "')\" onkeypress=\"if(event.key==='Enter') readMessage('" + msgId + "')\" aria-label=\"Message from " + fromAddr + ", Subject: " + subj + "\">" +
                             "<strong>Subject: " + subj + "</strong>" +
                             "<span>From: " + fromAddr + " | Date: " + dateStr + "</span>" +
                             "</li>";
@@ -494,7 +299,7 @@ async function refreshInbox() {
             announce("Inbox refreshed. " + messages.length + " messages found.");
         }
     } catch (err) {
-        console.error(err);
+        announce("Unable to refresh inbox at this moment.");
     }
 }
 
@@ -503,24 +308,18 @@ async function readMessage(id) {
     document.getElementById('inboxList').style.display = "none";
     
     try {
-        const response = await fetch("https://api.mail.tm/messages/" + id, {
-            headers: { "Authorization": "Bearer " + currentToken }
-        });
+        const response = await fetch("https://api.guerrillamail.com/ajax.php?f=fetch_email&email_id=" + encodeURIComponent(id) + "&sid_token=" + encodeURIComponent(currentToken));
         if (!response.ok) throw new Error("Message Read Failed");
         
         const data = await response.json();
-        const fromAddr = data.from.address || data.from;
-        const subj = data.subject || "No Subject";
-        const dateStr = new Date(data.createdAt).toLocaleString();
+        const fromAddr = data.mail_from || "Unknown Sender";
+        const subj = data.mail_subject || "No Subject";
+        const dateStr = data.mail_date || "";
         
         document.getElementById('msgSubject').innerText = subj;
         document.getElementById('msgFrom').innerText = "Sender: " + fromAddr + " | Date: " + dateStr;
         
-        let content = data.text;
-        if (data.html && data.html.length > 0) {
-            content = Array.isArray(data.html) ? data.html[0] : data.html;
-        }
-        
+        let content = data.mail_body || data.mail_excerpt || "";
         document.getElementById('msgContent').innerHTML = content;
         
         hideLoader();
@@ -532,7 +331,6 @@ async function readMessage(id) {
     } catch (err) {
         hideLoader();
         document.getElementById('inboxList').style.display = "block";
-        alert("Network Engine Exception: Unable to retrieve message content.");
         announce("Error: Unable to read message.");
     }
 }

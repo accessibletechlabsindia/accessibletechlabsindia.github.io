@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browser-Based Visual Assistance and Offline Audio Engineering for Independent Living | Accessible Tech Labs India</title>
+<meta name="description" content="Explore how zero-knowledge WebRTC camera analysis, audio light-probes, color detection, and local AI media workstations empower independent living.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Krishna Kumar, Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/blog/ai-camera-and-offline-media-accessibility/ai-camera-and-offline-media-accessibility.html">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="icon" href="../../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Browser-Based Visual Assistance and Offline Audio Engineering for Independent Living | Accessible Tech Labs India">
+<meta property="og:description" content="Explore how zero-knowledge WebRTC camera analysis, audio light-probes, color detection, and local AI media workstations empower independent living.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/blog/ai-camera-and-offline-media-accessibility/ai-camera-and-offline-media-accessibility.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Browser-Based Visual Assistance and Offline Audio Engineering for Independent Living | Accessible Tech Labs India">
+<meta name="twitter:description" content="Explore how zero-knowledge WebRTC camera analysis, audio light-probes, color detection, and local AI media workstations empower independent living.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<link rel="stylesheet" href="../../css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Browser-Based Visual Assistance and Offline Audio Engineering for Independent Living",
+  "description": "Explore how zero-knowledge WebRTC camera analysis, audio light-probes, color detection, and local AI media workstations empower independent living.",
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "inLanguage": [
+    "en",
+    "hi"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Krishna Kumar",
+    "jobTitle": "Founder & Lead System Architect"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://accessibletechlabsindia.org/blog/ai-camera-and-offline-media-accessibility/ai-camera-and-offline-media-accessibility.html"
+  }
+}
+</script>
+</head>
+<body data-page="blog-article">
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<atli-header path="../../" active="blog"></atli-header>
+
+<main id="main" class="main-container" tabindex="-1">
+
+<div class="card">
+<p class="mt-0"><a href="../../blog.html" class="btn" style="background-color: #475569; padding: 10px 20px; font-size: 0.95rem;">← Back to All Engineering Blogs</a></p>
+
+<div class="blog-meta-badge-row">
+<span class="blog-category-tag">Assistive & Braille Tech</span>
+<span>Published: November 26, 2026</span>
+<span>•</span>
+<span>Reading Time: 12 Min Read</span>
+<span>•</span>
+<span>Author: Krishna Kumar (Lead System Architect)</span>
+</div>
+
+<div class="blog-reader-toolbar" role="region" aria-label="Article Language and Natural Voice Audio Controls">
+<div class="blog-toolbar-top">
+<div>
+<strong id="blogCurrentLangBadge" style="font-size: 1.05rem; color: var(--primary-blue);">Current Language: English</strong>
+<p style="margin: 4px 0 0 0; font-size: 0.95rem;">Read or listen to this full in-depth technical guide in clear English or pure Hindi using natural online voices.</p>
+</div>
+<button type="button" id="blogLangToggleBtn" class="btn" aria-pressed="false" aria-label="Switch article language to Hindi. Currently reading in English.">Switch Language: हिंदी में पढ़ें (Read in Hindi)</button>
+</div>
+
+<div class="blog-audio-controls-grid">
+<div>
+<label for="blogVoiceSelect" class="input-label">Select Natural Voice (Female / Male)</label>
+<select id="blogVoiceSelect" aria-label="Select Natural Voice for reading aloud">
+<option value="female" selected>Neerja — Indian English (Female Natural Voice)</option>
+<option value="male">Prabhat — Indian English (Male Natural Voice)</option>
+</select>
+</div>
+<div>
+<label for="blogSpeedSelect" class="input-label">Reading Speed</label>
+<select id="blogSpeedSelect" aria-label="Select Audio Reading Speed">
+<option value="0.75">0.75x (Slow Clear Pace)</option>
+<option value="0.85">0.85x (Relaxed Pace)</option>
+<option value="1" selected>1.0x (Normal Natural Pace)</option>
+<option value="1.25">1.25x (Fast Professional Pace)</option>
+<option value="1.5">1.5x (High-Speed Review Pace)</option>
+<option value="1.75">1.75x (Rapid Pace)</option>
+<option value="2">2.0x (Maximum 2x Speed)</option>
+</select>
+</div>
+</div>
+
+<div class="blog-audio-btn-row">
+<button type="button" id="blogPlayBtn" class="btn">Listen to Article (Play Audio)</button>
+<button type="button" id="blogPauseBtn" class="btn" style="background-color: #d97706;" disabled>Pause Audio</button>
+<button type="button" id="blogRewindBtn" class="btn" style="background-color: #475569;" disabled>⏪ Rewind 10s</button>
+<button type="button" id="blogForwardBtn" class="btn" style="background-color: #475569;" disabled>⏩ Forward 10s</button>
+<button type="button" id="blogStopBtn" class="btn" style="background-color: #dc3545;" disabled>Stop Audio</button>
+</div>
+<div class="blog-seek-container">
+<div class="blog-seek-header">
+<label for="blogSeekSlider" id="blogSeekLabel">Audio Progress &amp; Timeline Slider</label>
+<span id="blogTimeCounter" aria-live="off">00:00 / 00:00 (0%)</span>
+</div>
+<input type="range" id="blogSeekSlider" min="0" max="100" value="0" step="1" aria-label="Seek Audio Position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="00:00 of 00:00 (0%)">
+</div>
+<p id="blogAudioStatus" class="blog-player-status">Ready to play article in Natural Online Voice.</p>
+</div>
+
+<div id="blogSrStatus" class="live-status" aria-live="assertive" aria-atomic="true"></div>
+
+<article id="articleContentEn" class="blog-article-body" lang="en">
+<h2>Browser-Based Visual Assistance and Offline Audio Engineering for Independent Living</h2>
+
+<p class="justify-text">Daily physical independence for a blind or low-vision person often comes down to dozens of small sensory questions: <em>"Did I leave the bedroom ceiling light turned on before leaving the house? Is this formal shirt navy blue or charcoal grey? Which medicine box or courier label am I holding in my hand? How can I boost the volume of a quiet lecture recording by 400 percent without distortion?"</em></p>
+<p class="justify-text">In the past, answering each of those questions required buying three or four expensive, single-purpose hardware gadgets—a standalone hardware light probe, a dedicated pocket color identifier, a hardware magnification scanner, and proprietary audio software—costing tens of thousands of rupees. Today, by harnessing modern browser APIs (WebRTC <code>MediaDevices</code>, HTML5 Canvas pixel matrices, and the WebAudio synthesizer engine) alongside offline Windows desktop workstations, your existing smartphone or laptop can perform all of these sensory translations locally with zero cloud surveillance.</p>
+
+<h3>1. Turning Any Device Camera into an Auditory Light Probe and Color Detector</h3>
+<p class="justify-text">You do not need to send live video feeds of the inside of your home to an external cloud server just to check whether a room lamp is turned on or to identify the color of a garment. A zero-knowledge <strong>Browser-Based Live Camera Assistant</strong> runs 100 percent locally inside your mobile or laptop web browser:</p>
+<ul>
+<li><strong>Real-Time Auditory Light Probe (Luminance-to-Pitch Sonification):</strong> When you switch the Live Camera Assistant to Light Detection mode, the engine samples the real-time RGB luminance matrix from your camera sensor 30 times per second and feeds it into a local WebAudio oscillator. As you pan your phone across a room, dark corners produce a low, gentle hum while bright ceiling bulbs, open windows, or glowing status LEDs on a Wi-Fi router produce a high-pitched musical tone—accompanied by exact spoken luminance percentages! You can verify in three seconds whether every light in your house is turned off before going to sleep.</li>
+<li><strong>Precision Color Identification in Natural Language:</strong> Point your camera at a shirt, saree, folder, or piece of fruit in Color Detection mode. The local pixel analyzer computes the dominant hue, saturation, and lightness values in the center reticle and announces clear, human-friendly color descriptions aloud through your screen reader.</li>
+<li><strong>Instant Local Camera OCR for Physical Labels:</strong> Need to read the printed title on a book cover, an appliance panel, or a packaged box? Capture a frame directly inside the Live Camera Assistant to run local Optical Character Recognition and hear the printed text spoken aloud without uploading a single image online.</li>
+</ul>
+
+<h3>2. Offline Image Enhancement and Low-Vision Contrast Engineering</h3>
+<p class="justify-text">For millions of citizens with low vision, cataracts, glaucoma, or color-vision deficiencies, standard photographs, scanned notes, and whiteboards often appear washed out and illegible. Uploading personal or office images to cloud photo editors compromises privacy and wastes bandwidth.</p>
+<ul>
+<li><strong>ImageMaster Studio (Microsoft Store Certified — 50 Offline Tools):</strong> We engineered <strong>ImageMaster Studio</strong> for Windows specifically to give blind and low-vision users an all-in-one offline visual workstation. It integrates 50 specialized local processing utilities—including high-contrast polarity inversion, edge-sharpening filters for reading faint handwriting, color-blindness Daltonization matrices, batch format converters, and complete EXIF metadata strippers.</li>
+<li><strong>Zero-Knowledge Browser Image Utilities:</strong> When you are working on any browser and need to convert image formats in bulk, generate high-resolution Windows <code>.ico</code> application icons, or render formatted text announcements into shareable visual image cards for sighted colleagues on WhatsApp, our <em>Image Format Converter</em>, <em>Image to Icon Maker</em>, and <em>Text to Image Converter</em> execute the entire graphics pipeline inside your local browser RAM.</li>
+</ul>
+
+<h3>3. High-Gain Accessible Media Playback and Voice-Driven Discovery</h3>
+<p class="justify-text">Many educational lectures, university webinars, and court or public recordings posted online suffer from terrible microphone levels—even when your Windows system volume and NVDA volume are set to 100%, the speaker's voice is barely a whisper. Meanwhile, standard web video players clutter the keyboard tab order with dozens of unlabelled advertising buttons.</p>
+<ul>
+<li><strong>ATL Media Downloader (Microsoft Store Certified Workstation):</strong> Our flagship Windows multimedia suite eliminates inaccessible web players completely. Press <code>Alt + V</code> to search for educational lectures, tutorials, or music hands-free using Google Voice Search, and play any stream inside the built-in <strong>Sovereign HTML5 Media Player</strong> featuring a hardware-accelerated WebAudio Gain Node capable of boosting quiet lecture audio up to <strong>400 percent</strong>!</li>
+<li><strong>Single-Keystroke Pitch, Speed, and Queue Control:</strong> Speed up long audio lectures up to 2.5x without robotic distortion, shift audio pitch in real time, or download full channels and playlists in accessible audio or 4K/8K video formats with complete NVDA/JAWS keyboard shortcut coverage.</li>
+</ul>
+
+<h3>4. Why Local Sensory Processing Is Essential for Personal Dignity and Privacy</h3>
+<p class="justify-text">Consider what a camera-based assistive tool sees during a typical day: it sees your bedroom, your family members, your medicine bottles, your bank letters, and your computer screen. When an app streams that camera feed to a remote corporate server for cloud processing, your most intimate domestic spaces are transmitted over the internet.</p>
+<ul>
+<li><strong>100% On-Device Sensory Sovereignty:</strong> By running camera luminance analysis, color recognition, OCR, and audio amplification strictly on your local CPU/GPU via WebRTC, WebAudio, and certified offline Windows binaries, Accessible Tech Labs India ensures that your camera and microphone work exclusively for you—never for an external server.</li>
+</ul>
+
+<div class="blog-key-takeaway">
+<strong>Assistive Tech Takeaway:</strong> Your existing smartphone and Windows PC already contain powerful sensors. Use our zero-knowledge <em>Live Camera Assistant</em> for instant room light checking, color identification, and label reading in your browser, and leverage our Microsoft Store certified <em>ATL Media Downloader</em> and <em>ImageMaster Studio</em> for 100% offline multimedia independence.
+</div>
+</article>
+
+<article id="articleContentHi" class="blog-article-body" lang="hi" hidden>
+<h2>ब्राउज़र-आधारित लाइव कैमरा असिस्टेंट और ऑफलाइन ऑडियो-मीडिया तकनीक: दैनिक जीवन में आत्मनिर्भरता के आधुनिक उपकरण</h2>
+
+<p class="justify-text">एक दृष्टिबाधित (Blind) या कम दृष्टि वाले (Low-Vision) व्यक्ति के दैनिक जीवन में आत्मनिर्भरता अक्सर दर्जनों छोटे-छोटे सवालों पर टिकी होती है—जैसे: <em>"क्या घर से बाहर निकलते समय कमरे की लाइट या बल्ब बंद हो गया है या अभी भी जल रहा है? मेरे हाथ में जो शर्ट है उसका रंग नेवी ब्लू है या ग्रे? इस दवाई के डिब्बे या कूरियर के पैकेट पर क्या नाम लिखा है? और किसी बहुत धीमी आवाज़ वाली कॉलेज लेक्चर रिकॉर्डिंग की आवाज़ को 400% तक साफ कैसे बढ़ाया जाए?"</em></p>
+<p class="justify-text">पहले इन छोटे-छोटे कामों के लिए बाज़ार से अलग-अलग महंगे हार्डवेयर गैजेट्स (जैसे अलग लाइट डिटेक्टर, अलग कलर रीडर मशीन और महंगे ऑडियो सॉफ्टवेयर) खरीदने पड़ते थे जिनकी कीमत हज़ारों रुपयों में होती थी। लेकिन आज आधुनिक ब्राउज़र तकनीक (WebRTC, HTML5 Canvas और WebAudio) तथा हमारे ऑफलाइन विंडोज सॉफ्टवेयर्स की बदौलत आपका अपना स्मार्टफोन और लैपटॉप बिना किसी बाहरी सर्वर पर आपकी फोटो या वीडियो भेजे, ये सारे काम 100% मुफ्त और ऑफलाइन कर सकता है।</p>
+
+<h3>1. अपने फोन या लैपटॉप कैमरे को 'ऑडियो लाइट डिटेक्टर' और 'कलर रीडर' बनाएं</h3>
+<p class="justify-text">अपने घर के कमरे की लाइट चेक करने या कपड़ों का रंग जानने के लिए आपको अपने घर के अंदर का लाइव वीडियो किसी विदेशी क्लाउड सर्वर पर भेजने की कोई आवश्यकता नहीं है। एक ज़ीरो-नॉलेज <strong>ब्राउज़र-आधारित लाइव कैमरा असिस्टेंट (Live Camera Assistant)</strong> सीधे आपके ब्राउज़र के अंदर लोकल मेमोरी में काम करता है:</p>
+<ul>
+<li><strong>आवाज़ की धुन से रोशनी पहचानना (Auditory Light Probe):</strong> जब आप इस टूल में Light Detection मोड चालू करके अपने फोन के कैमरे को कमरे में घुमाते हैं, तो यह कैमरे पर पड़ने वाली रोशनी को सीधे संगीत की ध्वनि (Audio Pitch) में बदल देता है। अंधेरे कोने में बहुत धीमी और भारी आवाज़ आती है, जबकि जलते हुए बल्ब, ट्यूबलाइट, खुली खिड़की या राउटर की छोटी LED लाइट के सामने कैमरा जाते ही तेज़ और ऊँची धुन बजने लगती है तथा स्क्रीन रीडर रोशनी का सटीक प्रतिशत भी बोलकर बताता है! रात को सोने या घर से बाहर जाने से पहले आप 3 सेकंड में खुद चेक कर सकते हैं कि घर की सारी लाइटें बंद हैं या नहीं।</li>
+<li><strong>कपड़ों और वस्तुओं का सटीक रंग पहचानना (Color Identification):</strong> किसी भी शर्ट, साड़ी, फाइल फोल्डर या वस्तु के सामने कैमरा रखकर Color Detection दबाएं—यह टूल तुरंत पिक्सल का विश्लेषण करके स्पष्ट भाषा में उसका रंग बोलकर बता देता है।</li>
+<li><strong>छपे हुए लेबल और कागज़ को तुरंत पढ़ना (Local Camera OCR):</strong> किसी डिब्बे, किताब के कवर या कागज़ पर क्या छपा है यह जानने के लिए उसी टूल के अंदर OCR मोड से फोटो कैप्चर करें—आपका ब्राउज़र बिना फोटो को इंटरनेट पर अपलोड किए उसके अंदर लिखे अक्षरों को पढ़कर सुना देगा।</li>
+</ul>
+
+<h3>2. लो-विज़न (Low-Vision) साथियों के लिए ऑफलाइन इमेज और कॉन्ट्रास्ट इंजीनियरिंग</h3>
+<p class="justify-text">कम रोशनी (Low Vision), ग्लूकोमा या कलर-ब्लाइंडनेस वाले लाखों साथियों को अक्सर धुंधले स्कैन किए गए नोट्स या हल्के रंग की तस्वीरें पढ़ने में बहुत कठिनाई होती है।</p>
+<ul>
+<li><strong>ImageMaster Studio (Microsoft Store प्रमाणित — 50 ऑफलाइन टूल्स):</strong> हमारा विंडोज सॉफ्टवेयर <strong>ImageMaster Studio</strong> विशेष रूप से एक्सेसिबिलिटी को ध्यान में रखकर बनाया गया है। इसमें एक ही जगह 50 ऑफलाइन टूल्स मिलते हैं—जिनमें धुंधले अक्षरों को गहरा करने वाले High-Contrast फिल्टर, कलर-ब्लाइंडनेस करेक्शन, बल्क इमेज फॉर्मेट कन्वर्टर और फोटो के अंदर छिपे EXIF/GPS डेटा को 100% साफ करने वाले टूल्स शामिल हैं।</li>
+<li><strong>ब्राउज़र के अंदर तुरंत ग्राफिक और आइकन निर्माण:</strong> यदि आपको बिना किसी सॉफ्टवेयर के तुरंत सैकड़ों तस्वीरों का फॉर्मेट (JPG, PNG, WebP) बदलना हो, विंडोज फोल्डर या ऐप के लिए <code>.ico</code> आइकन बनाना हो, या अपने लिखे हुए किसी संदेश को सुंदर फोटो कार्ड (Image Card) में बदलकर WhatsApp पर साझा करना हो, तो हमारे <em>Image Format Converter</em>, <em>Image to Icon Maker</em> और <em>Text to Image Converter</em> वेब टूल्स यह सारा काम आपके लोकल ब्राउज़र में कर देते हैं।</li>
+</ul>
+
+<h3>3. धीमी आवाज़ वाले लेक्चर को 400% तक बढ़ाना और वॉइस सर्च मीडिया प्लेयर</h3>
+<p class="justify-text">अक्सर इंटरनेट या यूट्यूब पर डाले गए कॉलेज लेक्चर, सेमिनार या पुरानी रिकॉर्डिंग्स की आवाज़ इतनी धीमी होती है कि लैपटॉप का वॉल्यूम 100% करने पर भी साफ सुनाई नहीं देता, और सामान्य वेब प्लेयर्स में दर्जनों विज्ञापनों के कारण स्क्रीन रीडर अटकता रहता है।</p>
+<ul>
+<li><strong>ATL Media Downloader (Microsoft Store प्रमाणित मल्टीमीडिया वर्कस्टेशन):</strong> हमारे इस विंडोज सॉफ्टवेयर में आप केवल <code>Alt + V</code> दबाकर अपनी आवाज़ (Google Voice Search) से कोई भी शैक्षणिक वीडियो, लेक्चर या भजन/संगीत खोज सकते हैं। इसके अंदर लगा <strong>Sovereign HTML5 Media Player</strong> किसी भी धीमी रिकॉर्डिंग की आवाज़ को बिना फटे <strong>400% (चार गुना)</strong> तक बूस्ट कर देता है!</li>
+<li><strong>कीबोर्ड से स्पीड, पिच और 8K डाउनलोड कंट्रोल:</strong> इसमें हर काम के लिए सीधा कीबोर्ड शॉर्टकट है जिससे दृष्टिबाधित छात्र लंबे लेक्चर्स को 2x स्पीड पर सुन सकते हैं या पूरे कोर्स की प्लेलिस्ट को ऑफलाइन सुनने के लिए एक क्लिक में डाउनलोड कर सकते हैं।</li>
+</ul>
+
+<h3>4. कैमरे और माइक्रोफोन वाले टूल्स का 'Zero-Knowledge Local' होना क्यों अनिवार्य है?</h3>
+<p class="justify-text">ज़रा सोचिए—जब आप किसी कैमरा असिस्टेंट ऐप का उपयोग करते हैं, तो वह कैमरा आपके घर के कमरे, आपके परिवार, आपकी दवाइयों और आपके निजी कागज़ात को देखता है। यदि कोई ऐप उस वीडियो को प्रोसेस करने के लिए अपने बाहरी सर्वर पर भेजता है, तो आपके घर की निजी तस्वीरें इंटरनेट पर चली जाती हैं।</p>
+<ul>
+<li><strong>100% ऑन-डिवाइस प्राइवेसी की गारंटी:</strong> इसीलिए Accessible Tech Labs India के कैमरा, ऑडियो और इमेज टूल्स सारा विश्लेषण सीधे आपके अपने फोन या लैपटॉप के प्रोसेसर (Local CPU/RAM) पर करते हैं—ताकि आपका कैमरा और माइक्रोफोन केवल आपकी सेवा करे, किसी बाहरी सर्वर की नहीं।</li>
+</ul>
+
+<div class="blog-key-takeaway">
+<strong>आत्मनिर्भरता का सार:</strong> आपका स्मार्टफोन और लैपटॉप ही आपका सबसे बड़ा सहायक उपकरण है। कमरे की रोशनी, कपड़ों के रंग और छपे हुए लेबल जांचने के लिए हमारे ज़ीरो-नॉलेज <em>Live Camera Assistant</em> का उपयोग करें, और ऑफलाइन मीडिया व इमेज प्रोसेसिंग के लिए हमारे Microsoft Store प्रमाणित <em>ATL Media Downloader</em> और <em>ImageMaster Studio</em> का लाभ उठाएं।
+</div>
+</article>
+
+</div>
+
+<section class="card" aria-labelledby="related-action-heading">
+<h2 id="related-action-heading" class="section-header mt-0">Explore Related Zero-Knowledge Tools &amp; Resources</h2>
+<p class="justify-text">Put the engineering principles and cyber safety workflows from this guide into immediate practice using our certified desktop software and 100% client-side web utilities:</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 16px;">
+<a href="../../tools/image-to-text.html" class="btn">Extract Text from Images with Local OCR (Image to Text)</a>
+<a href="../../blog.html" class="btn" style="background-color: #475569;">Browse All Engineering Articles</a>
+<a href="../../tools.html" class="btn" style="background-color: #475569;">Explore All Free Web Tools</a>
+</div>
+</section>
+
+</main>
+
+<atli-footer path="../../"></atli-footer>
+<script src="../../components/header.js"></script>
+<script src="../../components/footer.js"></script>
+<script src="../../components/blog-reader.js"></script>
+</body>
+</html>

@@ -2,278 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Professional Image Converter - Accessible Tech Labs India</title>
-<meta name="description" content="Enterprise-grade zero-knowledge image converter. Convert formats losslessly, process folders, and generate organized ZIP archives entirely in your browser.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offline Bulk Image Format Converter | Accessible Tech Labs India</title>
+<meta name="description" content="Convert single images or entire folders between PNG, JPG, and WebP formats locally in your browser and export organized ZIP archives.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/professional-image-converter.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Offline Bulk Image Format Converter | Accessible Tech Labs India">
+<meta property="og:description" content="Convert single images or entire folders between PNG, JPG, and WebP formats locally in your browser and export organized ZIP archives.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/professional-image-converter.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Offline Bulk Image Format Converter | Accessible Tech Labs India">
+<meta name="twitter:description" content="Convert single images or entire folders between PNG, JPG, and WebP formats locally in your browser and export organized ZIP archives.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<link rel="stylesheet" href="../css/style.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-<style>
-:root {
-    --primary-blue: #0a4275;
-    --primary-blue-dark: #062c4f;
-    --bg-light: #f8f9fa;
-    --text-main: #333333;
-    --text-heading: #1a1a1a;
-    --card-bg: #ffffff;
-    --focus-gold: #ffc107;
-    --border-color: #e0e0e0;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Offline Bulk Image Format Converter",
+  "url": "https://accessibletechlabsindia.org/tools/professional-image-converter.html",
+  "description": "Convert single images or entire folders between PNG, JPG, and WebP formats locally in your browser and export organized ZIP archives.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
 }
-body {
-    background-color: var(--bg-light);
-    color: var(--text-main);
-    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-    line-height: 1.6;
-    margin: 0;
-    padding: 0;
-    -webkit-font-smoothing: antialiased;
-}
-h1, h2, h3, h4, h5, h6 {
-    color: var(--text-heading);
-    font-weight: 600;
-    margin-top: 0;
-    margin-bottom: 1rem;
-}
-a {
-    color: var(--primary-blue-dark);
-    text-decoration: underline;
-    transition: all 0.2s ease;
-}
-a:hover {
-    color: var(--primary-blue);
-    text-decoration: none;
-}
-.main-container {
-    max-width: 1100px;
-    margin: 40px auto;
-    padding: 0 25px;
-}
-header {
-    background-color: var(--card-bg);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-    padding: 25px 5%;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    text-align: center;
-}
-nav {
-    margin-top: 15px;
-}
-nav a {
-    margin: 0 15px;
-    font-weight: 700;
-    color: var(--primary-blue-dark);
-}
-.active-link {
-    text-decoration: none;
-    border-bottom: 3px solid var(--focus-gold);
-}
-.voluntary-box {
-    background-color: #eef4ff;
-    border-left: 5px solid var(--primary-blue);
-    padding: 30px;
-    border-radius: 8px;
-    margin-bottom: 40px;
-    color: var(--primary-blue-dark);
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-}
-.section-header {
-    border-bottom: 2px solid var(--border-color);
-    padding-bottom: 15px;
-    margin-bottom: 20px;
-}
-.justify-text {
-    text-align: justify;
-    font-size: 1.1rem;
-}
-.mt-0 {
-    margin-top: 0;
-}
-.workspace-card {
-    background-color: var(--card-bg);
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    padding: 40px;
-    border-top: 8px solid var(--primary-blue);
-    margin-bottom: 40px;
-}
-.upload-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-bottom: 30px;
-}
-.upload-box {
-    border: 3px dashed var(--primary-blue);
-    background-color: #f0f7ff;
-    border-radius: 12px;
-    padding: 40px 20px;
-    text-align: center;
-    transition: all 0.3s ease;
-    cursor: pointer;
-}
-.upload-box:focus-within, .upload-box:hover {
-    border-color: var(--focus-gold);
-    background-color: #fff9e6;
-}
-.file-label {
-    display: block;
-    font-size: 1.3rem;
-    font-weight: 800;
-    color: var(--primary-blue-dark);
-    margin-bottom: 15px;
-    cursor: pointer;
-}
-.input-file {
-    width: 100%;
-    padding: 10px;
-    font-size: 1rem;
-    background: white;
-    border: 1px solid var(--border-color);
-    border-radius: 6px;
-}
-.status-panel {
-    background-color: #e8f5e9;
-    border: 1px solid #c8e6c9;
-    padding: 20px;
-    border-radius: 8px;
-    margin-bottom: 30px;
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: #2e7d32;
-    display: none;
-    text-align: center;
-}
-.control-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-bottom: 30px;
-    display: none;
-}
-.input-group {
-    margin-bottom: 25px;
-}
-.input-label {
-    display: block;
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: var(--primary-blue-dark);
-    margin-bottom: 10px;
-}
-select.input-field {
-    width: 100%;
-    padding: 15px;
-    border-radius: 8px;
-    border: 2px solid var(--border-color);
-    font-size: 1.1rem;
-    font-weight: 600;
-    box-sizing: border-box;
-    cursor: pointer;
-}
-select:focus, button:focus {
-    outline: 3px solid var(--focus-gold);
-    border-color: var(--primary-blue);
-}
-.btn-action {
-    background-color: var(--primary-blue);
-    color: #ffffff;
-    border: none;
-    padding: 20px;
-    font-size: 1.4rem;
-    font-weight: 800;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    width: 100%;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-.btn-action:hover {
-    background-color: var(--primary-blue-dark);
-    transform: translateY(-2px);
-    box-shadow: 0 8px 15px rgba(10, 66, 117, 0.2);
-}
-.btn-action:disabled {
-    background-color: #6c757d;
-    cursor: not-allowed;
-    transform: none;
-    box-shadow: none;
-}
-.btn-success {
-    background-color: #28a745;
-}
-.btn-success:hover {
-    background-color: #218838;
-}
-.progress-container {
-    display: none;
-    margin: 30px 0;
-    text-align: center;
-}
-progress {
-    width: 100%;
-    height: 25px;
-    border-radius: 12px;
-    appearance: none;
-}
-progress::-webkit-progress-bar {
-    background-color: var(--border-color);
-    border-radius: 12px;
-}
-progress::-webkit-progress-value {
-    background-color: var(--primary-blue);
-    border-radius: 12px;
-}
-.status-text {
-    font-weight: bold;
-    color: var(--primary-blue-dark);
-    font-size: 1.3rem;
-    margin-top: 15px;
-    display: block;
-}
-#resultArea {
-    display: none;
-    margin-top: 40px;
-    border-top: 2px solid var(--border-color);
-    padding-top: 30px;
-    text-align: center;
-}
-.download-msg {
-    font-size: 1.5rem;
-    color: #28a745;
-    font-weight: 800;
-    margin-bottom: 25px;
-}
-footer {
-    background-color: var(--card-bg);
-    padding: 40px 0;
-    text-align: center;
-    margin-top: 60px;
-    border-top: 1px solid var(--border-color);
-}
-.toast {
-    position: fixed;
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    background-color: var(--text-heading);
-    color: #ffffff;
-    padding: 16px 32px;
-    border-radius: 50px;
-    font-weight: bold;
-    font-size: 1.1rem;
-    display: none;
-    z-index: 9999;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-}
-.toast-error {
-    background-color: #dc3545;
-}
-</style>
+</script>
 </head>
-<body>
+<body data-page="professional-image-converter">
 
-<a class="skip-link" href="#main" style="position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <atli-header path="../" active="tools"></atli-header>
 <main id="main" class="main-container">

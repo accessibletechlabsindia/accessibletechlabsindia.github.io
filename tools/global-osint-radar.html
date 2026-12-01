@@ -1,244 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="manifest" href="site.webmanifest">
-<link rel="icon" href="favicon.ico">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta charset="UTF-8">
-<title>Global OSINT Breach Radar - Accessible Tech Labs India</title>
-<meta name="description" content="Enterprise-grade threat intelligence and dark web exposure scanner. Verify email integrity against global data breaches with zero-knowledge privacy.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zero-Knowledge Email Breach Checker | Accessible Tech Labs India</title>
+<meta name="description" content="Check if your email address has been exposed in known dark web leaks or public data breaches using privacy-first threat intelligence.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/global-osint-radar.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Zero-Knowledge Email Breach Checker | Accessible Tech Labs India">
+<meta property="og:description" content="Check if your email address has been exposed in known dark web leaks or public data breaches using privacy-first threat intelligence.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/global-osint-radar.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zero-Knowledge Email Breach Checker | Accessible Tech Labs India">
+<meta name="twitter:description" content="Check if your email address has been exposed in known dark web leaks or public data breaches using privacy-first threat intelligence.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
 <link rel="stylesheet" href="../css/style.css">
-<style>
-body {
-    background-color: #0d1117;
-    color: #c9d1d9;
-    font-family: system-ui, -apple-system, sans-serif;
-    line-height: 1.6;
-    margin: 0;
-    padding: 0;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Zero-Knowledge Email Breach Checker",
+  "url": "https://accessibletechlabsindia.org/tools/global-osint-radar.html",
+  "description": "Check if your email address has been exposed in known dark web leaks or public data breaches using privacy-first threat intelligence.",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
 }
-.main-container {
-    max-width: 1100px;
-    margin: 20px auto;
-    padding: 40px;
-    background: #161b22;
-    border-radius: 20px;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
-    border-top: 10px solid #e34c26;
-}
-.privacy-notice {
-    background: #010409;
-    color: #e6edf3;
-    padding: 35px;
-    border-radius: 12px;
-    border-left: 6px solid #e34c26;
-    margin-bottom: 40px;
-    line-height: 1.8;
-    text-align: justify;
-}
-.privacy-notice h2 { 
-    color: #ff7b72; 
-    margin-top: 0; 
-    font-size: 2.2em; 
-}
-.privacy-notice p { 
-    font-size: 1.15em; 
-    margin-bottom: 20px; 
-}
-.workspace {
-    background: #010409;
-    padding: 35px;
-    border-radius: 15px;
-    border: 2px solid #30363d;
-    display: block;
-}
-.workspace h2 {
-    color: #e34c26;
-    margin-top: 0;
-    border-bottom: 2px solid #30363d;
-    padding-bottom: 10px;
-    font-size: 2rem;
-    text-transform: uppercase;
-}
-.input-group {
-    margin-bottom: 25px;
-}
-.input-label {
-    display: block;
-    font-size: 18px;
-    font-weight: bold;
-    color: #ff7b72;
-    margin-bottom: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-.input-field {
-    width: 100%;
-    padding: 18px;
-    border-radius: 8px;
-    border: 2px solid #30363d;
-    font-size: 1.3rem;
-    font-weight: bold;
-    color: #c9d1d9;
-    background: #161b22;
-    box-sizing: border-box;
-    transition: border-color 0.3s;
-    font-family: monospace;
-}
-.input-field:focus {
-    border-color: #e34c26;
-    outline: 3px solid #ffcc00;
-}
-.control-row {
-    display: flex;
-    gap: 15px;
-    margin-top: 25px;
-    flex-wrap: wrap;
-}
-.btn-action {
-    flex: 1;
-    min-width: 250px;
-    padding: 18px 25px;
-    border-radius: 8px;
-    border: none;
-    font-weight: bold;
-    font-size: 1.1rem;
-    transition: background 0.3s, transform 0.2s;
-    background: #da3633;
-    color: white;
-    cursor: pointer;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-.btn-action:hover { 
-    background: #f85149; 
-    transform: translateY(-2px);
-}
-.btn-action:focus {
-    outline: 3px solid #ffcc00;
-}
-.btn-secondary { 
-    background: #21262d; 
-    border: 1px solid #30363d;
-}
-.btn-secondary:hover {
-    background: #30363d;
-}
-.loader {
-    display: none;
-    font-size: 1.3rem;
-    font-weight: bold;
-    color: #e34c26;
-    text-align: center;
-    padding: 30px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-.report-card {
-    display: none;
-    background: #161b22;
-    border: 2px solid #30363d;
-    border-radius: 12px;
-    padding: 30px;
-    margin-top: 35px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
-}
-.status-banner {
-    padding: 20px;
-    border-radius: 8px;
-    text-align: center;
-    font-size: 1.8rem;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    margin-bottom: 30px;
-}
-.status-secure {
-    background: #010409;
-    color: #3fb950;
-    border: 2px solid #238636;
-}
-.status-breach {
-    background: #010409;
-    color: #f85149;
-    border: 2px solid #da3633;
-}
-.breach-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
-}
-.breach-item {
-    background: #010409;
-    border: 1px solid #30363d;
-    border-left: 5px solid #da3633;
-    padding: 25px;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    text-align: left;
-}
-.breach-title {
-    font-size: 1.6rem;
-    color: #ff7b72;
-    margin-top: 0;
-    margin-bottom: 15px;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    border-bottom: 1px solid #30363d;
-    padding-bottom: 10px;
-    word-break: break-word;
-}
-.breach-detail-row {
-    margin-bottom: 10px;
-    font-size: 1.1rem;
-}
-.detail-label {
-    color: #8b949e;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-right: 10px;
-}
-.detail-value {
-    color: #e6edf3;
-    font-weight: bold;
-}
-.btn-verify {
-    background: #238636;
-    padding: 12px 20px;
-    font-size: 1rem;
-    margin-top: 20px;
-    min-width: unset;
-    width: 100%;
-}
-.btn-verify:hover {
-    background: #2ea043;
-}
-.toast {
-    position: fixed;
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #21262d;
-    color: #e6edf3;
-    padding: 15px 30px;
-    border-radius: 50px;
-    display: none;
-    z-index: 1000;
-    font-weight: bold;
-    font-size: 1.1rem;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
-    border: 1px solid #30363d;
-}
-</style>
+</script>
 </head>
-<body>
+<body data-page="global-osint-radar">
 
-<a class="skip-link" href="#main" style="position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <atli-header path="../" active="tools"></atli-header>
 <main id="main" class="main-container">

@@ -1,229 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="manifest" href="site.webmanifest">
-<link rel="icon" href="favicon.ico">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta charset="UTF-8">
-<title>Global Payload Drop-Node - Accessible Tech Labs India</title>
-<meta name="description" content="Enterprise-grade cloud payload transfer matrix. Upload and deploy large classified files up to 1GB with zero-knowledge retention and auto-destruct capabilities.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encrypted Cloud File Sharing Drop-Node | Accessible Tech Labs India</title>
+<meta name="description" content="Share large files up to 1GB securely with direct encrypted download links, zero-knowledge retention, and automatic file expiration.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
+<meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/tools/global-payload-drop.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Encrypted Cloud File Sharing Drop-Node | Accessible Tech Labs India">
+<meta property="og:description" content="Share large files up to 1GB securely with direct encrypted download links, zero-knowledge retention, and automatic file expiration.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/tools/global-payload-drop.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Encrypted Cloud File Sharing Drop-Node | Accessible Tech Labs India">
+<meta name="twitter:description" content="Share large files up to 1GB securely with direct encrypted download links, zero-knowledge retention, and automatic file expiration.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
 <link rel="stylesheet" href="../css/style.css">
-<style>
-body {
-    background-color: #0d1117;
-    color: #c9d1d9;
-    font-family: system-ui, -apple-system, sans-serif;
-    line-height: 1.6;
-    margin: 0;
-    padding: 0;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Encrypted Cloud File Sharing Drop-Node",
+  "url": "https://accessibletechlabsindia.org/tools/global-payload-drop.html",
+  "description": "Share large files up to 1GB securely with direct encrypted download links, zero-knowledge retention, and automatic file expiration.",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "All",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
 }
-.main-container {
-    max-width: 1100px;
-    margin: 20px auto;
-    padding: 40px;
-    background: #161b22;
-    border-radius: 20px;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
-    border-top: 10px solid #3fb950;
-}
-.privacy-notice {
-    background: #010409;
-    color: #e6edf3;
-    padding: 35px;
-    border-radius: 12px;
-    border-left: 6px solid #3fb950;
-    margin-bottom: 40px;
-    line-height: 1.8;
-    text-align: justify;
-}
-.privacy-notice h2 { 
-    color: #56d364; 
-    margin-top: 0; 
-    font-size: 2.2em; 
-}
-.privacy-notice p { 
-    font-size: 1.15em; 
-    margin-bottom: 20px; 
-}
-.workspace {
-    background: #0d1117;
-    padding: 35px;
-    border-radius: 15px;
-    border: 2px solid #30363d;
-    display: block;
-}
-.workspace h2 {
-    color: #3fb950;
-    margin-top: 0;
-    border-bottom: 2px solid #30363d;
-    padding-bottom: 10px;
-    font-size: 2rem;
-}
-.drop-zone {
-    border: 3px dashed #30363d;
-    border-radius: 12px;
-    padding: 60px 20px;
-    text-align: center;
-    background: #010409;
-    transition: all 0.3s ease;
-    cursor: pointer;
-    margin-bottom: 25px;
-}
-.drop-zone:hover, .drop-zone:focus {
-    border-color: #3fb950;
-    background: #161b22;
-    outline: none;
-}
-.drop-zone-text {
-    font-size: 1.5rem;
-    font-weight: bold;
-    color: #8b949e;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-.drop-zone-highlight {
-    color: #3fb950;
-}
-.file-info {
-    display: none;
-    font-size: 1.3rem;
-    color: #e6edf3;
-    font-weight: bold;
-    margin-top: 15px;
-    word-break: break-all;
-}
-.control-row {
-    display: flex;
-    gap: 15px;
-    margin-top: 25px;
-    flex-wrap: wrap;
-}
-.btn-action {
-    flex: 1;
-    min-width: 250px;
-    padding: 18px 25px;
-    border-radius: 8px;
-    border: none;
-    font-weight: bold;
-    font-size: 1.1rem;
-    transition: background 0.3s, transform 0.2s;
-    background: #238636;
-    color: #ffffff;
-    cursor: pointer;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-.btn-action:hover:not(:disabled) { 
-    background: #2ea043; 
-    transform: translateY(-2px);
-}
-.btn-action:disabled {
-    background: #21262d;
-    color: #484f58;
-    cursor: not-allowed;
-    transform: none;
-}
-.btn-action:focus {
-    outline: 3px solid #ffcc00;
-}
-.btn-danger {
-    background: #da3633;
-}
-.btn-danger:hover:not(:disabled) {
-    background: #f85149;
-}
-.progress-container {
-    display: none;
-    margin-top: 30px;
-    background: #010409;
-    border: 2px solid #30363d;
-    border-radius: 8px;
-    overflow: hidden;
-    position: relative;
-    height: 45px;
-}
-.progress-fill {
-    height: 100%;
-    width: 0%;
-    background: #238636;
-    transition: width 0.3s ease;
-}
-.progress-text {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-weight: bold;
-    color: #ffffff;
-    font-size: 1.2rem;
-    text-shadow: 1px 1px 3px #000000;
-}
-.telemetry-display {
-    display: none;
-    margin-top: 15px;
-    font-family: monospace;
-    font-size: 1.15rem;
-    color: #56d364;
-    text-align: center;
-    font-weight: bold;
-    background: #010409;
-    padding: 12px;
-    border-radius: 8px;
-    border: 1px solid #30363d;
-}
-.report-card {
-    display: none;
-    background: #161b22;
-    border: 2px solid #3fb950;
-    border-radius: 12px;
-    padding: 30px;
-    margin-top: 35px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
-    text-align: center;
-}
-.report-header {
-    font-size: 1.8rem;
-    font-weight: bold;
-    color: #3fb950;
-    margin-bottom: 20px;
-    padding-bottom: 15px;
-    border-bottom: 2px solid #30363d;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-.link-display {
-    font-size: 1.4rem;
-    color: #58a6ff;
-    font-weight: bold;
-    background: #010409;
-    padding: 20px;
-    border-radius: 8px;
-    border: 1px solid #30363d;
-    word-break: break-all;
-    margin-bottom: 25px;
-}
-.toast {
-    position: fixed;
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #21262d;
-    color: #e6edf3;
-    padding: 15px 30px;
-    border-radius: 50px;
-    display: none;
-    z-index: 1000;
-    font-weight: bold;
-    font-size: 1.1rem;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
-    border: 1px solid #30363d;
-}
-</style>
+</script>
 </head>
-<body>
+<body data-page="global-payload-drop">
 
-<a class="skip-link" href="#main" style="position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <atli-header path="../" active="tools"></atli-header>
 <main id="main" class="main-container">

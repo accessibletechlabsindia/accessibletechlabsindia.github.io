@@ -533,7 +533,7 @@ function handleIncomingData(d) {
         if(el) { el.remove(); playTone('delete'); announce(otherName + " listened to your voice message. It is now burned."); }
     } else if (d.type === 'location') {
         playTone('receive');
-        const mapsLink = `https://www.google.com/maps/search/?api=1&query=...{d.lat},${d.lng}`;
+        const mapsLink = `https://www.google.com/maps/search/?api=1&query=${d.lat},${d.lng}`;
         const locHtml = `📍 Shared Location: <br><a href="${mapsLink}" target="_blank" style="color:#58a6ff; font-weight:bold;">Open in Google Maps</a>`;
         appendMessageHtml(d.id, otherName, locHtml, false, null);
         announce(otherName + " shared a location.");
@@ -874,7 +874,7 @@ function shareCurrentLocation() {
         navigator.geolocation.getCurrentPosition(pos => {
             const lat = pos.coords.latitude.toFixed(5);
             const lng = pos.coords.longitude.toFixed(5);
-            const mapsLink = `https://www.google.com/maps/search/?api=1&query=$${lat},${lng}`;
+            const mapsLink = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
             const msgId = generateMsgId();
             
             conn.send({type: 'location', id: msgId, live: false, lat: lat, lng: lng});

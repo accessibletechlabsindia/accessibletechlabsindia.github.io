@@ -2,21 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Official NVDA Add-ons | Accessible Tech Labs India</title>
-<link rel="stylesheet" href="../css/style.css">
-<meta name="description" content="Discover professional NVDA add-ons developed by Accessible Tech Labs India. Access our collection of officially listed and high-quality screen reader enhancements designed to improve accessibility and productivity for users worldwide.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="../icons/favicon-16x16.png">
+<title>Official NVDA Screen Reader Add-ons | Accessible Tech Labs India</title>
+<meta name="description" content="Explore officially approved NVDA screen reader add-ons by Accessible Tech Labs India, engineered for zero-knowledge privacy, security, and productivity.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Accessible Tech Labs India">
 <meta name="theme-color" content="#005a9c">
+<link rel="canonical" href="https://accessibletechlabsindia.org/Addons/Addons.html">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessible Tech Labs India">
+<meta property="og:title" content="Official NVDA Screen Reader Add-ons | Accessible Tech Labs India">
+<meta property="og:description" content="Explore officially approved NVDA screen reader add-ons by Accessible Tech Labs India, engineered for zero-knowledge privacy, security, and productivity.">
+<meta property="og:url" content="https://accessibletechlabsindia.org/Addons/Addons.html">
+<meta property="og:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Official NVDA Screen Reader Add-ons | Accessible Tech Labs India">
+<meta name="twitter:description" content="Explore officially approved NVDA screen reader add-ons by Accessible Tech Labs India, engineered for zero-knowledge privacy, security, and productivity.">
+<meta name="twitter:image" content="https://accessibletechlabsindia.org/images/logo-of-accessible-tech-labs-india-ATLI.png">
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Official NVDA Screen Reader Add-ons",
+  "url": "https://accessibletechlabsindia.org/Addons/Addons.html",
+  "description": "Explore officially approved NVDA screen reader add-ons by Accessible Tech Labs India, engineered for zero-knowledge privacy, security, and productivity.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Accessible Tech Labs India",
+    "url": "https://accessibletechlabsindia.org/"
+  }
+}
+</script>
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" data-skip-search="true" href="#addonSearch">Skip to search</a>
 
 <atli-header path="../" active="addons"></atli-header>
-<main id="main" class="main-container">
+<main id="main" class="main-container" tabindex="-1">
 
 <section class="card" role="region" aria-labelledby="addons-heading">
 <h2 id="addons-heading" class="section-header mt-0">Official NVDA Add-ons Repository</h2>
@@ -31,13 +67,13 @@ We firmly believe that high-end accessibility should never come at the cost of s
 </p>
 </section>
 
-<section class="card">
-<h2 class="section-header mt-0">Search Official Add-ons</h2>
+<section class="card" role="search" aria-labelledby="addon-search-heading">
+<h2 id="addon-search-heading" class="section-header mt-0">Search Official Add-ons</h2>
 <label for="addonSearch" class="input-label">Type add-on name or keyword...</label>
-<input type="text" id="addonSearch" placeholder="Search Add-ons..." aria-label="Search Add-ons">
+<input type="search" id="addonSearch" placeholder="Search Add-ons..." aria-label="Search Add-ons">
 <div class="control-row" style="margin-top: 20px;">
 <button class="btn" onclick="executeSearch()">Search</button>
-<button class="btn" onclick="clearSearch()" style="background-color: #64748b; margin-left: 10px;">Clear</button>
+<button class="btn" id="clearAddonSearchBtn" onclick="clearSearch()" style="background-color: #64748b; margin-left: 10px; display: none;">Clear</button>
 </div>
 <p id="searchStatus" aria-live="polite" style="color: #28a745; font-weight: bold; margin-top: 15px; font-size: 1.1rem;"></p>
 </section>
@@ -108,9 +144,15 @@ function executeSearch() {
 
 function clearSearch() {
     document.getElementById("addonSearch").value = "";
+    document.getElementById("clearAddonSearchBtn").style.display = "none";
     showAllAddons();
     document.getElementById("searchStatus").innerText = "Search cleared. Displaying all add-ons.";
+    document.getElementById("addonSearch").focus();
 }
+
+document.getElementById("addonSearch").addEventListener("input", function(e) {
+    document.getElementById("clearAddonSearchBtn").style.display = e.target.value.trim().length > 0 ? "inline-block" : "none";
+});
 
 document.getElementById("addonSearch").addEventListener("keydown", function(e) {
     if (e.key === "Enter") {

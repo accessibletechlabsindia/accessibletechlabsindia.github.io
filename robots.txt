@@ -1,12 +1,19 @@
 User-agent: *
 Allow: /
+Disallow: /newsletter/broadcast.html
+Disallow: /support-system/dashboard.html
 
-Sitemap: https://accessibletechlabsindia.org/sitemap.xml
 User-agent: Googlebot
 Allow: /
+Disallow: /newsletter/broadcast.html
+Disallow: /support-system/dashboard.html
 
 User-agent: Googlebot-Image
 Allow: /
 
 User-agent: bingbot
 Allow: /
+Disallow: /newsletter/broadcast.html
+Disallow: /support-system/dashboard.html
+
+Sitemap: https://accessibletechlabsindia.org/sitemap.xml
